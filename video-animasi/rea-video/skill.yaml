@@ -1,0 +1,5 @@
+name: rea-video
+title: rea-video — Bedah Video Referensi Shot-by-Shot
+description: 'Reverse-engineer video apa pun shot-by-shot (live/AI/3D/kode) ke format VIDEO.md + rencana remake. Apache-2.0. Analisis offline jalan di VM (ffmpeg + Python 3.10+).'
+category: Creative
+include_in_prompt: false

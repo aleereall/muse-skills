@@ -1,0 +1,5 @@
+name: youtube-transcript-api
+title: YouTube Transcript API
+description: Ambil transcript YouTube tanpa download video, tanpa API key, untuk riset dan ringkasan konten.
+category: bisnis-pemasaran
+include_in_prompt: false

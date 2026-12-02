@@ -1,0 +1,5 @@
+name: remotion
+title: Remotion Video Engine (React)
+description: 'Programmatic video with React: frame-pure compositions, Studio, render. Guide only on this VM (needs Node + headless Chromium).'
+category: Creative
+include_in_prompt: false

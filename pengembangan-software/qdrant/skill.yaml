@@ -1,0 +1,5 @@
+name: "qdrant"
+title: "Qdrant — Vector Database"
+description: "Vector database open source untuk pencarian semantik dan RAG: jalan di laptop (bukan VM ini), koleksi kecil, matikan telemetri, jangan expose tanpa auth."
+category: "pengembangan-software/data-memory"
+include_in_prompt: false

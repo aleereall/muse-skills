@@ -1,0 +1,5 @@
+name: "glade-mcp"
+title: "Glade MCP for Unity/Godot"
+description: "Agent edit scene, script, physics, dan build game Unity atau Godot lewat MCP (Glade). Panduan saja — repo sangat muda, audit dulu."
+category: "game-dev"
+include_in_prompt: false

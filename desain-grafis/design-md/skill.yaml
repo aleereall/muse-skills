@@ -1,0 +1,5 @@
+name: design-md
+title: DESIGN.md Skill
+description: Author/validate/export Google's DESIGN.md token spec files.
+category: Creative
+include_in_prompt: false

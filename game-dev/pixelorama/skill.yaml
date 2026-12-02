@@ -1,0 +1,5 @@
+name: "pixelorama"
+title: "Pixelorama Pixel Art"
+description: "Gambar pixel art, animasi sprite, dan export sprite sheet untuk game dengan Pixelorama. Laptop, CPU-only, tanpa GPU."
+category: "game-dev"
+include_in_prompt: false

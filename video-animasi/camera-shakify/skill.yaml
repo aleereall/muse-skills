@@ -1,0 +1,5 @@
+name: camera-shakify
+title: "Camera Shakify — Camera Shake Realistis untuk Blender"
+description: "Add-on Blender untuk camera shake dari data motion-capture asli. Kode GPL-3.0, data shake CC0. v0.5.1 perbaiki bug API Blender 5.0. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

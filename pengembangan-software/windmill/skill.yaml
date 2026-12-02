@@ -1,0 +1,5 @@
+name: windmill
+title: Windmill — Script jadi API & Workflow
+description: Script Python/TypeScript jadi API, jadwal, dan workflow. Panduan saja; AGPLv3, berat, butuh Docker+DB.
+category: produktivitas/automation
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: rife
+title: RIFE — Interpolasi Frame AI (Slowmo Halus, 30fps ke 60fps)
+description: 'RIFE (ECCV 2022): tebak frame di antara frame asli untuk 60fps/slowmo halus; MIT; PANDUAN SAJA — butuh GPU + PyTorch/CUDA dan model dari Google Drive, tidak jalan di VM ini.'
+category: video-animasi
+include_in_prompt: false

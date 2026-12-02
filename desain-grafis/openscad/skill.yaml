@@ -1,0 +1,5 @@
+name: "openscad"
+title: "OpenSCAD Script CAD"
+description: "Buat model 3D parametrik untuk 3D print dengan menulis script CAD di OpenSCAD. Panduan saja — laptop, bukan untuk Roblox."
+category: "video-animasi/3d"
+include_in_prompt: false

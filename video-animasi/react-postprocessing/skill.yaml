@@ -1,0 +1,5 @@
+name: "react-postprocessing"
+title: "React Postprocessing — Efek Film (Bloom, DoF) untuk R3F"
+description: "Wrapper React untuk library postprocessing: Bloom, Depth of Field, Noise, Vignette di atas scene three.js/R3F. Finishing, bukan konten. Butuh three.js + R3F."
+category: "video-animasi"
+include_in_prompt: false

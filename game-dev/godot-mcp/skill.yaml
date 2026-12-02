@@ -1,0 +1,5 @@
+name: "godot-mcp"
+title: "Godot MCP (Coding-Solo)"
+description: "Hubungkan coding agent ke Godot Engine lewat MCP. Panduan saja — build dari source, jangan via npx (npm 0.1.1 tanpa fix keamanan issue #95)."
+category: "game-dev"
+include_in_prompt: false

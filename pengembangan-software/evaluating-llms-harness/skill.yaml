@@ -1,0 +1,5 @@
+name: evaluating-llms-harness
+title: lm-evaluation-harness - LLM Benchmarking
+description: 'lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).'
+category: Software development
+include_in_prompt: false

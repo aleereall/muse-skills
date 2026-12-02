@@ -1,0 +1,5 @@
+name: threert
+title: ThreeRT Real-Time Path Tracing with three.js-style API
+description: 'Hardware ray-traced three.js: real-time path tracer (Rust + wgpu) behind a three.js-style API. Guide only on this VM (needs GPU with ray tracing, macOS/iOS client or build from source).'
+category: Creative
+include_in_prompt: false

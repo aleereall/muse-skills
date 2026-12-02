@@ -1,0 +1,5 @@
+name: webcheck
+title: Web-Check — Cek Website
+description: Cek DNS, SSL, hosting, dan header keamanan sebuah website lewat layanan hosted, untuk recon awal.
+category: keamanan
+include_in_prompt: false

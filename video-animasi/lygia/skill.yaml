@@ -1,0 +1,5 @@
+name: lygia
+title: LYGIA Granular Multi-Language Shader Library
+description: 'LYGIA shader library: granular reusable functions in GLSL, HLSL, Metal, WGSL, WESL and CUDA. Guide only on this VM (shaders need a GPU to execute). Note: Prosperity License — noncommercial free, commercial use 30-day trial only.'
+category: Creative
+include_in_prompt: false

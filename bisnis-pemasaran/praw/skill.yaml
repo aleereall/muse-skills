@@ -1,0 +1,5 @@
+name: praw
+title: PRAW — Reddit API Wrapper
+description: Baca post dan komentar Reddit lewat API resmi (OAuth) untuk riset non-komersial.
+category: bisnis-pemasaran
+include_in_prompt: false

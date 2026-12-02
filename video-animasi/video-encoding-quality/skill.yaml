@@ -1,0 +1,5 @@
+name: video-encoding-quality
+title: Video Encoding Quality — Ukur & Encode Video Final (VMAF + SVT-AV1)
+description: 'Kualitas akhir terukur: skor VMAF (Netflix) untuk menilai encode vs master, dan SVT-AV1 untuk encode AV1 kualitas tertinggi sebelum upload. Panduan saja, ukur & encode di laptop.'
+category: Creative
+include_in_prompt: false

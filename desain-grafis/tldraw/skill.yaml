@@ -1,0 +1,5 @@
+name: tldraw
+title: tldraw Infinite Canvas for Scene Planning
+description: 'React SDK for infinite-canvas whiteboards and storyboards; free for development only, production needs a paid license key.'
+category: Creative
+include_in_prompt: false

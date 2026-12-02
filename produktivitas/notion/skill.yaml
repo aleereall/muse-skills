@@ -1,0 +1,5 @@
+name: notion
+title: Notion
+description: 'Notion API + ntn CLI: pages, databases, markdown, Workers.'
+category: Work and knowledge
+include_in_prompt: false

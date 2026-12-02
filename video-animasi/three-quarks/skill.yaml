@@ -1,0 +1,5 @@
+name: three-quarks
+title: three.quarks Particle System / VFX for three.js
+description: 'three.js particle system and VFX: sparks, smoke, trails, explosions. Guide only on this VM (needs WebGL/GPU).'
+category: Creative
+include_in_prompt: false

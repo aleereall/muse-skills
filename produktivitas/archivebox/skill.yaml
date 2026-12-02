@@ -1,0 +1,5 @@
+name: archivebox
+title: ArchiveBox — Arsip Website
+description: Arsip halaman web lengkap untuk referensi jangka panjang; panduan saja di VM ini (disk bloat).
+category: produktivitas/riset
+include_in_prompt: false

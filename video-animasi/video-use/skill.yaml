@@ -1,0 +1,5 @@
+name: video-use
+title: video-use — Edit Video dengan Coding Agent
+description: 'Edit video lewat percakapan: transkrip ElevenLabs Scribe jadi EDL, render ffmpeg, self-eval tiap cut; butuh API key ElevenLabs berbayar.'
+category: Creative
+include_in_prompt: false

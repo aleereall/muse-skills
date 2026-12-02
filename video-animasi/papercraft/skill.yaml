@@ -1,0 +1,5 @@
+name: papercraft
+title: papercraft — Handcrafted Pop-Up Papercraft Style (three.js / Canvas 2D)
+description: 'Build games, interactive scenes, web pages, animations and videos in a handcrafted pop-up papercraft style: cardstock pieces on hinges, soft world-tinted shadows, tilt-shift macro lens. Guide only on this VM (needs laptop + browser/GPU + Chrome for rendering).'
+category: Creative
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: blender-mcp-assembly-skill
+title: Blender MCP Assembly Skill — Aturan rakit geometri via MCP (anti model meledak)
+description: 'Disiplin assembly geometri Blender via MCP: rencana sambungan dulu, konvensi ukuran, verifikasi bounds/overlap, audit akhir. Panduan saja — lapisan aturan di atas blender-mcp, butuh Blender di laptop.'
+category: video-animasi/3d
+include_in_prompt: false

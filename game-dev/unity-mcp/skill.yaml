@@ -1,0 +1,5 @@
+name: "unity-mcp"
+title: "Unity MCP (CoplayDev)"
+description: "Hubungkan coding agent ke Unity lewat MCP: edit scene, script, dan proyek. Panduan saja — laptop + Unity, pin commit/tag (default beta)."
+category: "game-dev"
+include_in_prompt: false

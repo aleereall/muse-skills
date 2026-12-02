@@ -1,0 +1,5 @@
+name: bug-bounty-latest
+title: Bug Bounty Latest Techniques & Resources (2025-2026)
+description: Use when hunting bugs or learning attack vectors.
+category: Security
+include_in_prompt: false

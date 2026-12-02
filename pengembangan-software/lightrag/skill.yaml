@@ -1,0 +1,5 @@
+name: "lightrag"
+title: "LightRAG — RAG Dokumen + Knowledge Graph (PANDUAN SAJA)"
+description: "Panduan saja: RAG dokumen + knowledge graph, full install berat. Wajib HOST=127.0.0.1 atau LIGHTRAG_API_KEY — server default bind 0.0.0.0 tanpa auth. Pilih satu dari tiga memory/RAG."
+category: "pengembangan-software/data-memory"
+include_in_prompt: false

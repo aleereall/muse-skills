@@ -1,0 +1,5 @@
+name: teams-meeting-pipeline
+title: Teams Meeting Pipeline
+description: Teams meeting summaries, job replay, Graph subscriptions.
+category: Work and knowledge
+include_in_prompt: false

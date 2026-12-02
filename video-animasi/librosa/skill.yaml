@@ -1,0 +1,5 @@
+name: librosa
+title: librosa — Deteksi Beat untuk Animasi Sinkron Musik
+description: Analisis audio Python (tempo/beat/onset) untuk menghasilkan beats.json; CPU-only, hanya untuk video bermusik — dites jalan di VM ini via venv.
+category: video-animasi
+include_in_prompt: false

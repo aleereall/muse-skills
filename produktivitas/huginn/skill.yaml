@@ -1,0 +1,5 @@
+name: huginn
+title: Huginn — Agen Pemantau Otomatis
+description: Agen yang memantau sumber lalu bertindak sendiri (email, webhook). Panduan saja; Ruby+DB, ganti login default.
+category: produktivitas/automation
+include_in_prompt: false

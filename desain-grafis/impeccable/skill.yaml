@@ -1,0 +1,5 @@
+name: impeccable
+title: Impeccable — Kosakata Desain & Anti-Slop untuk Coding Agent
+description: 'Perintah desain, critique, audit, dan detektor AI slop deterministik untuk agen coding; tanpa API key.'
+category: Creative
+include_in_prompt: false

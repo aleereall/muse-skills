@@ -1,0 +1,5 @@
+name: plan
+title: Plan Mode
+description: Write a markdown plan to .hermes/plans/; no execution.
+category: Software development
+include_in_prompt: false

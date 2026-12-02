@@ -1,0 +1,5 @@
+name: taste-skill
+title: taste-skill — Anti-Slop Frontend Design Skill
+description: 'Agent skill that builds professional company websites at figma.com/x.ai level: one design system, real photos and product UI, browser checker and finish gate. Guide only on this VM (needs Node 22+ and Chrome on laptop).'
+category: Creative
+include_in_prompt: false

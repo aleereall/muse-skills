@@ -1,0 +1,5 @@
+name: changedetection-io
+title: changedetection.io — Pemantau Perubahan Halaman
+description: Dapat notifikasi tiap halaman web berubah; pantau halaman bounty, docs, dan harga (mode HTML statis).
+category: produktivitas/riset
+include_in_prompt: false

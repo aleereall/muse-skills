@@ -1,0 +1,5 @@
+name: pillow
+title: Pillow — Manipulasi Gambar (Python)
+description: Buka, olah, dan simpan gambar (thumbnail, overlay teks, resize/komposit) untuk aset video; terverifikasi 11.3.0 di venv video-env VM ini.
+category: video-animasi
+include_in_prompt: false

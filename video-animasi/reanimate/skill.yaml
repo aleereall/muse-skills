@@ -1,0 +1,5 @@
+name: reanimate
+title: reanimate — Tiru Animasi Web Referensi Frame-by-Frame
+description: 'Claude Code skill: rekam animasi web (situs/mp4/gif/Lottie), bangun ulang di kode sendiri, buktikan samanya frame-by-frame. MIT. Butuh Bun + Playwright Chromium (laptop).'
+category: Creative
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "stagehand"
+title: "Stagehand Browser Agent SDK"
+description: "Extract structured data and drive web pages with Stagehand using observe, act, and extract in TypeScript, Python, or Go."
+category: "Software development"
+include_in_prompt: false

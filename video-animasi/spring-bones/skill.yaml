@@ -1,0 +1,5 @@
+name: spring-bones
+title: "Spring Bones — Efek Pegas / Bouncy di Tulang untuk Blender"
+description: "Add-on Blender alpha untuk efek pegas dinamis di pose bone (posisi + rotasi, collision, axis lock). Bukti 5.x: commit 'Updated to Blender 5x' Mar 2026. Tanpa lisensi — pakai wiggle-bones sebagai default. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

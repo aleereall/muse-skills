@@ -1,0 +1,5 @@
+name: bug-bounty-environment-setup
+title: Setting Up a Bug Bounty Research Environment
+description: Set up a full Web3 & recon bug bounty research environment.
+category: Security
+include_in_prompt: false

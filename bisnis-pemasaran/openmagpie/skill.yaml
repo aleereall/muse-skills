@@ -1,0 +1,5 @@
+name: openmagpie
+title: OpenMagpie — Social Listening
+description: Social listening lintas platform (self-host, butuh Docker + LLM); proyek sangat muda; panduan saja.
+category: bisnis-pemasaran
+include_in_prompt: false

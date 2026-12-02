@@ -1,0 +1,5 @@
+name: kokoro
+title: Kokoro — Text-to-Speech Ringan (CPU)
+description: TTS open-source 82M parameter, CPU, Apache 2.0; HANYA voice-over Bahasa Inggris, Bahasa Indonesia tidak didukung.
+category: musik-audio
+include_in_prompt: false

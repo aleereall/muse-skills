@@ -1,0 +1,5 @@
+name: raea
+title: raea — Render Anything Engine (React di GPU, Rust + Bevy)
+description: 'Render engine GPU: video/motion/3D/game sebagai React + TypeScript, lebih cepat dari realtime, + raea check otomatis. FSL-1.1-ALv2. EKSPERIMENTAL, butuh GPU (laptop).'
+category: Creative
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: react-spring
+title: react-spring — Animasi React Berbasis Fisika Pegas
+description: 'react-spring / @react-spring/web v10: gerakan UI fisika pegas (useSpring, useTrail, useTransition) untuk React; MIT; prototype rasa gerak untuk Remotion — render final pakai spring() bawaan Remotion agar deterministik.'
+category: video-animasi
+include_in_prompt: false

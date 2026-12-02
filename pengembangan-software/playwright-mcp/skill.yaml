@@ -1,0 +1,5 @@
+name: "playwright-mcp"
+title: "Playwright MCP Browser Automation"
+description: "Drive a real browser through the Playwright MCP server using accessibility snapshots, for deterministic web automation and testing."
+category: "Software development"
+include_in_prompt: false

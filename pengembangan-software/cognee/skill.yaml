@@ -1,0 +1,5 @@
+name: "cognee"
+title: "Cognee — Memori Jangka Panjang Agen (PANDUAN SAJA)"
+description: "Panduan saja: memori jangka panjang agen AI, full install berat. Cek dulu integrasi Cognee di skill hermes-agent sebelum install terpisah. Pilih satu dari tiga memory/RAG."
+category: "pengembangan-software/data-memory"
+include_in_prompt: false

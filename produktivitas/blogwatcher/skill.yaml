@@ -1,0 +1,5 @@
+name: blogwatcher
+title: Blogwatcher
+description: Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.
+category: Research
+include_in_prompt: false

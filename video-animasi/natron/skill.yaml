@@ -1,0 +1,5 @@
+name: natron
+title: Natron — Compositor Video Node-Based (Gaya Nuke/Fusion)
+description: 'Compositor video node-based open-source (GPL-2.0): pipeline linear float 32-bit, manajemen warna OpenColorIO/ACES, plugin OpenFX, Curve Editor, render headless. Panduan saja, jalan di laptop Windows.'
+category: Creative
+include_in_prompt: false

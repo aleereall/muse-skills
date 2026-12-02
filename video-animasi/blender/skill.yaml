@@ -1,0 +1,5 @@
+name: "blender"
+title: "Blender — 3D Creation Suite (Modeling, Rigging, Animasi, Render)"
+description: "Blender itu sendiri: modeling, rigging, animasi karakter, simulasi, render Cycles/EEVEE, ekspor GLB. Panduan saja — butuh Blender di laptop, tidak terinstall di VM ini."
+category: "video-animasi"
+include_in_prompt: false

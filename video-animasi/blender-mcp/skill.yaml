@@ -1,0 +1,5 @@
+name: "blender-mcp"
+title: "Blender MCP (mcp-for-blender)"
+description: "Hubungkan coding agent ke Blender lewat MCP: buat/edit scene, objek, material, dan render dari agent. Panduan saja — butuh Blender 3.0+ di laptop."
+category: "video-animasi/3d"
+include_in_prompt: false

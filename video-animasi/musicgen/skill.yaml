@@ -1,0 +1,5 @@
+name: musicgen
+title: MusicGen — Text-to-Music BGM (AudioCraft, Meta)
+description: 'MusicGen (AudioCraft): tulis suasana jadi BGM instrumental; kode MIT tapi WEIGHTS CC-BY-NC 4.0 = NON-KOMERSIAL, jangan untuk Shorts monetisasi; PANDUAN SAJA — butuh GPU 16GB, tidak jalan di VM ini.'
+category: video-animasi
+include_in_prompt: false

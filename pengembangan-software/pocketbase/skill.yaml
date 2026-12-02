@@ -1,0 +1,5 @@
+name: "pocketbase"
+title: "PocketBase — Backend Single-File (PANDUAN SAJA)"
+description: "Panduan saja: backend single-file SQLite + auth. Repo GitHub diarsip dan pindah host yang belum diaudit — jangan clone/install sebelum audit. Pilih satu backend: Supabase ATAU PocketBase."
+category: "pengembangan-software"
+include_in_prompt: false

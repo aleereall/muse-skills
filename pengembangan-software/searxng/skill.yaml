@@ -1,0 +1,5 @@
+name: searxng
+title: SearXNG — Search Engine Sendiri
+description: Mesin pencari self-host yang menggabungkan banyak sumber tanpa tracking; panduan saja di VM ini.
+category: produktivitas/riset
+include_in_prompt: false

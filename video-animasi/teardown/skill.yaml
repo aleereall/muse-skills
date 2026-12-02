@@ -1,0 +1,5 @@
+name: teardown
+title: teardown — Interactive 3D Machine Simulator You Can Take Apart
+description: 'Build an interactive 3D simulator of a real machine (engine, landing gear, linkage) as one offline HTML page with live panels, cutaways and an auto tour, then record it frame by frame to 60 fps video. Guide only on this VM (needs laptop + Chromium + GPU).'
+category: Creative
+include_in_prompt: false

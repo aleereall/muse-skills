@@ -1,0 +1,5 @@
+name: llm-wiki
+title: Karpathy's LLM Wiki
+description: 'Karpathy''s LLM Wiki: build/query interlinked markdown KB.'
+category: Research
+include_in_prompt: false

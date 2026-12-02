@@ -1,0 +1,5 @@
+name: gif-search
+title: GIF Search (Tenor API)
+description: Search/download GIFs from Tenor via curl + jq.
+category: Creative
+include_in_prompt: false

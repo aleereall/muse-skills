@@ -1,0 +1,5 @@
+name: llama-cpp
+title: llama.cpp + GGUF
+description: llama.cpp local GGUF inference + HF Hub model discovery.
+category: Software development
+include_in_prompt: false

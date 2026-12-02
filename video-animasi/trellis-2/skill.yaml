@@ -1,0 +1,5 @@
+name: "trellis-2"
+title: "TRELLIS.2 Image-to-3D"
+description: "Generate aset 3D detail dari gambar/teks dengan model Microsoft TRELLIS.2. Panduan saja — butuh GPU ≥24 GB VRAM, Linux-only."
+category: "video-animasi/3d"
+include_in_prompt: false

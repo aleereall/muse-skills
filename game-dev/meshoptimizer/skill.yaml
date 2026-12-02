@@ -1,0 +1,5 @@
+name: meshoptimizer
+title: meshoptimizer & gltfpack — Optimasi mesh (kecil + cepat di GPU)
+description: 'Library optimasi mesh C/C++ (MIT): vertex cache/overdraw/fetch, kuantisasi, kompresi, simplifikasi, LOD; jalur praktis gltfpack untuk optimasi file glTF/GLB hasil ekspor Blender. Panduan saja — CPU, tanpa GPU.'
+category: game-dev
+include_in_prompt: false

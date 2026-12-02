@@ -1,0 +1,5 @@
+name: p5js
+title: p5.js Production Pipeline
+description: 'p5.js sketches: gen art, shaders, interactive, 3D.'
+category: Creative
+include_in_prompt: false

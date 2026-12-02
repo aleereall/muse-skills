@@ -1,0 +1,5 @@
+name: docx
+title: DOCX Skill
+description: Create, read, edit Word .docx documents and templates.
+category: Work and knowledge
+include_in_prompt: false

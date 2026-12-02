@@ -1,0 +1,5 @@
+name: github-repo-management
+title: GitHub Repository Management
+description: Clone/create/fork repos; manage remotes, releases.
+category: Software development
+include_in_prompt: false

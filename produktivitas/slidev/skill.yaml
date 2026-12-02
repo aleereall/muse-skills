@@ -1,0 +1,5 @@
+name: slidev
+title: Slidev — Presentasi Markdown + Vue
+description: Presentasi interaktif dari Markdown + Vue; export PDF butuh Playwright-Chromium. Panduan saja.
+category: produktivitas
+include_in_prompt: false

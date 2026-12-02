@@ -1,0 +1,5 @@
+name: tissue
+title: "Tissue — Computational Design untuk Blender"
+description: "Add-on Blender untuk tessellate, dual mesh, dan reaction-diffusion (ornamen & pola organik di atas mesh). GPL-3.0, test suite jalan di Blender 5.0–5.2 + beta. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

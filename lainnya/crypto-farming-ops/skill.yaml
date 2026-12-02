@@ -1,0 +1,5 @@
+name: crypto-farming-ops
+title: Crypto Farming Operations
+description: Use when tracking or executing crypto farming tasks.
+category: Crypto
+include_in_prompt: false

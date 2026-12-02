@@ -1,0 +1,5 @@
+name: mermaid-cli
+title: Mermaid CLI — Diagram dari Teks
+description: Render diagram Mermaid (flowchart, sequence, ERD) jadi SVG/PNG/PDF via CLI.
+category: produktivitas
+include_in_prompt: false

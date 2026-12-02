@@ -1,0 +1,5 @@
+name: findmy
+title: Find My (Apple)
+description: Track Apple devices/AirTags via FindMy.app on macOS.
+category: Work and knowledge
+include_in_prompt: false

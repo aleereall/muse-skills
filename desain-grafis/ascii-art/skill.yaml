@@ -1,0 +1,5 @@
+name: ascii-art
+title: ASCII Art Skill
+description: 'ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.'
+category: Creative
+include_in_prompt: false

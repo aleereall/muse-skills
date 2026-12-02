@@ -1,0 +1,5 @@
+name: github-code-review
+title: GitHub Code Review
+description: 'Review PRs: diffs, inline comments via gh or REST.'
+category: Software development
+include_in_prompt: false

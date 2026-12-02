@@ -1,0 +1,5 @@
+name: himalaya
+title: Himalaya Email CLI
+description: 'Himalaya CLI: IMAP/SMTP email from terminal.'
+category: Work and knowledge
+include_in_prompt: false

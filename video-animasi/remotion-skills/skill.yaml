@@ -1,0 +1,5 @@
+name: remotion-skills
+title: Remotion Skills — 14 Skill Resmi Video Remotion
+description: Kumpulan resmi 14 skill Remotion (create, markup, studio, render, captions, maps, dst). Video sebagai kode React; render butuh Node + headless Chromium.
+category: video-animasi
+include_in_prompt: false

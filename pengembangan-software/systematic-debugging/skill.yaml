@@ -1,0 +1,5 @@
+name: systematic-debugging
+title: Systematic Debugging
+description: '4-phase root cause debugging: understand bugs before fixing.'
+category: Software development
+include_in_prompt: false

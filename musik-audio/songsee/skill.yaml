@@ -1,0 +1,5 @@
+name: songsee
+title: songsee
+description: Audio spectrograms/features (mel, chroma, MFCC) via CLI.
+category: Creative
+include_in_prompt: false

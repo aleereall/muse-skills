@@ -1,0 +1,5 @@
+name: yt-dlp
+title: yt-dlp — YouTube Downloader
+description: Download video, audio, subtitle, dan metadata dari YouTube dan ratusan situs lain via CLI ringan.
+category: bisnis-pemasaran
+include_in_prompt: false

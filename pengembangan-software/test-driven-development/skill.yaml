@@ -1,0 +1,5 @@
+name: test-driven-development
+title: Test-Driven Development (TDD)
+description: 'TDD: enforce RED-GREEN-REFACTOR, tests before code.'
+category: Software development
+include_in_prompt: false

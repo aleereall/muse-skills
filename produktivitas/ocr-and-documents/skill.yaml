@@ -1,0 +1,5 @@
+name: ocr-and-documents
+title: PDF & Document Extraction
+description: Extract text from PDFs/scans (pymupdf, marker-pdf).
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "graphiti"
+title: "Graphiti — Knowledge Graph Temporal (PANDUAN SAJA)"
+description: "Panduan saja: knowledge graph temporal untuk memori agen, butuh Neo4j/FalkorDB + LLM. Pilih satu dari tiga memory/RAG: Graphiti ATAU LightRAG ATAU Cognee."
+category: "pengembangan-software/data-memory"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: ace-step
+title: ACE-Step — Generate Lagu dari Teks (Panduan Saja)
+description: Panduan text-to-music open-source; butuh CUDA GPU, tidak jalan di VM ini.
+category: musik-audio
+include_in_prompt: false

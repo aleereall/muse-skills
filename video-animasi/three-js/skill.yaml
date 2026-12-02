@@ -1,0 +1,5 @@
+name: "three-js"
+title: "Three.js — Library JavaScript 3D (WebGL/WebGPU)"
+description: "Library 3D fondasi untuk scene, kamera, dan camera move di web/Remotion. MIT. Dipakai di claude-animated-shorts."
+category: "video-animasi"
+include_in_prompt: false

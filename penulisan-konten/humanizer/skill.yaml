@@ -1,0 +1,5 @@
+name: humanizer
+title: 'Humanizer: Remove AI Writing Patterns'
+description: 'Humanize text: strip AI-isms and add real voice.'
+category: Creative
+include_in_prompt: false

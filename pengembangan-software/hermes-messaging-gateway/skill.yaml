@@ -1,0 +1,5 @@
+name: hermes-messaging-gateway
+title: Hermes Messaging Gateway Setup & Troubleshooting
+description: Set up or debug a Hermes messaging-gateway connection.
+category: Software development
+include_in_prompt: false

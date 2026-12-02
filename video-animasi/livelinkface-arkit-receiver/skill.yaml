@@ -1,0 +1,5 @@
+name: livelinkface-arkit-receiver
+title: LiveLinkFace ARKit Receiver — Face Capture iPhone ke Blender
+description: 'Blender add-on: streams 52 ARKit blendshapes from iPhone Live Link Face to shape keys in real time. Guide only on this VM (needs iPhone TrueDepth + Blender 4.5/5.1 on laptop).'
+category: Creative
+include_in_prompt: false

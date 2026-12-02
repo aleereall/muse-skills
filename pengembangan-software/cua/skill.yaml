@@ -1,0 +1,5 @@
+name: "cua"
+title: "Cua Computer Use Spaces Driver and SDK"
+description: "Give agents full desktops and sandboxes with Cua Spaces, Cua Driver, Lume, and the Cua SDK, and choose the right part for the machine in front of you."
+category: "Software development"
+include_in_prompt: false

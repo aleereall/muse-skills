@@ -1,0 +1,5 @@
+name: pixelfx
+title: pixelfx — 244 Efek Pixel Art + Acting (Wind-up, Freeze, Recovery)
+description: '244 efek pixel art + skill Claude Code + data acting (wind-up, freeze on contact, recovery). Ekspor sprite sheet untuk engine apa pun. MIT, deterministik, tanpa GPU.'
+category: Creative
+include_in_prompt: false

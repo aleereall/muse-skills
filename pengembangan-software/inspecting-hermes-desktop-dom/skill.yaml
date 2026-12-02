@@ -1,0 +1,5 @@
+name: inspecting-hermes-desktop-dom
+title: Inspecting the live Hermes desktop DOM
+description: Read the live Hermes desktop DOM/CSS over CDP.
+category: Software development
+include_in_prompt: false

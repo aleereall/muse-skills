@@ -1,0 +1,5 @@
+name: wan-2-1
+title: Wan2.1 Text/Image-to-Video AI (Alibaba)
+description: 'Model AI video open-source Alibaba: text-to-video, image-to-video, first-last-frame, VACE. Panduan saja — tidak jalan di VM; di laptop RTX 3050 8 GB hanya realistis model 1.3B 480p (offload/GGUF).'
+category: video-animasi
+include_in_prompt: false

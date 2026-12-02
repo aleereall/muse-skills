@@ -1,0 +1,5 @@
+name: "synfig-studio"
+title: "Synfig Studio 2D Vector Animation"
+description: "Animasi 2D vector dengan tweening dan bone rigging di Synfig Studio. Panduan saja — laptop, CPU-only."
+category: "video-animasi"
+include_in_prompt: false

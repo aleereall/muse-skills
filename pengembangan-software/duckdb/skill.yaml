@@ -1,0 +1,5 @@
+name: "duckdb"
+title: "DuckDB — Query CSV/JSON/Parquet Pakai SQL"
+description: "Database analitik in-process tanpa server: query CSV, JSON, Parquet, dan Excel langsung dengan SQL lewat CLI atau Python."
+category: "pengembangan-software/data-memory"
+include_in_prompt: false

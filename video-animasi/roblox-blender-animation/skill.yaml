@@ -1,0 +1,5 @@
+name: roblox-blender-animation
+title: "Roblox Blender Animation — pipeline animasi karakter R15 Blender ke Studio"
+description: "Pipeline produksi animasi karakter Roblox lewat Blender end to end: story/shotlist, modeling R15, rigging & skinning, animasi, export ke Studio (.rbxanim/FBX), publish asset ID, sampai playback AnimationTrack di Luau — dengan 8 gate, 3 script pemeriksa Blender, dan template."
+category: "video-animasi"
+include_in_prompt: false

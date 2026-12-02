@@ -1,0 +1,5 @@
+name: mineru
+title: MinerU — PDF Rumit jadi Markdown
+description: Konversi PDF kompleks (rumus, tabel) ke Markdown/JSON. Panduan saja; lisensi bersyarat + telemetri on by-default.
+category: produktivitas
+include_in_prompt: false

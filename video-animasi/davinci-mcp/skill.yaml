@@ -1,0 +1,5 @@
+name: davinci-mcp
+title: davinci-mcp — Agen Mengendalikan DaVinci Resolve (Gratis via Interchange)
+description: 'MCP server 37 tool untuk DaVinci Resolve: beat grid, color match ke LUT .cube, loudness EBU R128, FCPXML/EDL. Apache-2.0. Butuh Resolve Free + Python 3.10+ (laptop). Repo kecil (38 stars).'
+category: Creative
+include_in_prompt: false

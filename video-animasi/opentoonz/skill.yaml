@@ -1,0 +1,5 @@
+name: "opentoonz"
+title: "OpenToonz 2D Frame-by-Frame Animation"
+description: "Animasi 2D frame-by-frame ala anime dengan OpenToonz (Xsheet, onion skin). Panduan saja — laptop, CPU-only."
+category: "video-animasi"
+include_in_prompt: false

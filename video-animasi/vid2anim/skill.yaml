@@ -1,0 +1,5 @@
+name: vid2anim
+title: vid2anim — Video jadi Animasi 3D (AI Mocap + Retargeting)
+description: 'Open-source video-to-3D-animation: MediaPipe/DWPose/GVHMR pose estimation retargeted to Mixamo/VRM/Rigify rigs, Blender add-on + CLI. Guide only on this VM (needs Python 3.10-3.12 on laptop; CPU engine OK).'
+category: Creative
+include_in_prompt: false

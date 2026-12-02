@@ -1,0 +1,5 @@
+name: youtube-content
+title: YouTube Content Tool
+description: YouTube transcripts to summaries, threads, blogs.
+category: Creative
+include_in_prompt: false

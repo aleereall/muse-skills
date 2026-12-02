@@ -1,0 +1,5 @@
+name: leomoon-lightstudio
+title: "LeoMoon LightStudio — Sistem Lighting Studio untuk Blender"
+description: "Sistem lighting studio Blender: light profile, per-lampu, light linking, export EXR HDRI. GPL-3.0, gratis penuh (Blender Market hanya donasi), dites di Blender 5.1.1. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

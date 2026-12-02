@@ -1,0 +1,5 @@
+name: ucupaint
+title: "Ucupaint — Texture Layers untuk Eevee & Cycles di Blender"
+description: "Add-on Blender untuk texture layers, baking, decal, UDIM, dan VDM. GPL-3.0, 2.357 stars, aktif (Nov 2026) dengan perbaikan eksplisit Blender 5.3. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

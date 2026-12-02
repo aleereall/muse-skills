@@ -1,0 +1,5 @@
+name: "triposr"
+title: "TripoSR Single-Image-to-3D"
+description: "Ubah satu gambar menjadi model 3D dengan cepat memakai TripoSR (VAST-AI). Panduan saja — butuh GPU 6 GB lokal, atau coba HF Space dulu."
+category: "video-animasi/3d"
+include_in_prompt: false

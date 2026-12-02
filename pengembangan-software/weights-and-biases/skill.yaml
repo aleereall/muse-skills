@@ -1,0 +1,5 @@
+name: weights-and-biases
+title: 'Weights & Biases: ML Experiment Tracking & MLOps'
+description: 'W&B: log ML experiments, sweeps, model registry, dashboards.'
+category: Software development
+include_in_prompt: false

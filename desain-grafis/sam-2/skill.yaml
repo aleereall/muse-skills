@@ -1,0 +1,5 @@
+name: sam-2
+title: SAM 2 — Segmentasi Gambar & Video (Panduan Saja)
+description: Panduan segmentasi objek gambar/video Meta SAM 2; butuh GPU, tidak jalan di VM ini.
+category: desain-grafis
+include_in_prompt: false

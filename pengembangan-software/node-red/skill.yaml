@@ -1,0 +1,5 @@
+name: node-red
+title: Node-RED — Workflow Visual
+description: Automation low-code berbasis flow visual; wajib adminAuth sebelum expose ke internet.
+category: produktivitas/automation
+include_in_prompt: false

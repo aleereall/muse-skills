@@ -1,0 +1,5 @@
+name: blender-mcp-bridge
+title: Blender MCP Bridge (seehiong) — MCP Blender alternatif via HTTP, record/replay sesi, 3D-print prep
+description: 'Server MCP Blender alternatif (HTTP streamable): 106 tool modeling/sculpting/arsitektur, record & replay sesi, Blender Studio, design rules + cek/repair mesh 3D-print, ekspor 3MF. Panduan saja — butuh Blender 4.2+ di laptop.'
+category: video-animasi/3d
+include_in_prompt: false

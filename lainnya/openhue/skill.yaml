@@ -1,0 +1,5 @@
+name: openhue
+title: OpenHue CLI
+description: Control Philips Hue lights, scenes, rooms via OpenHue CLI.
+category: Smart home
+include_in_prompt: false

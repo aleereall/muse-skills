@@ -1,0 +1,5 @@
+name: github-auth
+title: GitHub Authentication Setup
+description: 'GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login.'
+category: Software development
+include_in_prompt: false

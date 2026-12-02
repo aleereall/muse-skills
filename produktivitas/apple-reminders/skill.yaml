@@ -1,0 +1,5 @@
+name: apple-reminders
+title: Apple Reminders
+description: 'Apple Reminders via remindctl: add, list, complete.'
+category: Work and knowledge
+include_in_prompt: false

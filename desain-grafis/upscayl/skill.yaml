@@ -1,0 +1,5 @@
+name: upscayl
+title: Upscayl — Upscale Gambar AI (Panduan Saja)
+description: Panduan aplikasi desktop upscale gambar AI; wajib GPU Vulkan, tidak jalan di VM ini.
+category: desain-grafis
+include_in_prompt: false

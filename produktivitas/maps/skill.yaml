@@ -1,0 +1,5 @@
+name: maps
+title: Maps Skill
+description: Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.
+category: Work and knowledge
+include_in_prompt: false

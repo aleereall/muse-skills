@@ -1,0 +1,5 @@
+name: cinetic
+title: cinetic Cinematic Launch Films from Code
+description: 'Agent skill that directs cinematic launch films and update videos in Remotion or HyperFrames, with copy checks, music-led sound, and strict QA gates.'
+category: Creative
+include_in_prompt: false

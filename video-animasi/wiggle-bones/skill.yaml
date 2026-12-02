@@ -1,0 +1,5 @@
+name: wiggle-bones
+title: Wiggle Bones — Secondary Motion / Fisika Tulang untuk Blender
+description: 'Blender add-on: springy bone physics for secondary motion (hair, tails, straps, accessories) with pinning, collision and one-click bake. Guide only on this VM (needs Blender 5.0+ on laptop).'
+category: Creative
+include_in_prompt: false

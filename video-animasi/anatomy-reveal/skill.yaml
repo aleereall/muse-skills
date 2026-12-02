@@ -1,0 +1,5 @@
+name: "anatomy-reveal"
+title: "Anatomy Reveal — Exploded-View Product Film"
+description: "Bangun objek fisik jadi figur anatomi isometrik + film reveal MP4 (9:16/16:9, 10 detik). Panduan saja — butuh Node 20+, Chrome, ffmpeg, ImageMagick 7 di laptop."
+category: "video-animasi"
+include_in_prompt: false

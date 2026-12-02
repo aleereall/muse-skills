@@ -1,0 +1,5 @@
+name: huashu-art-motion
+title: huashu-art-motion — 36 Gaya Seni + 9 Tata Bahasa Explainer
+description: 'Animasi seni dengan kode: 36 gaya lukis, 9 tata bahasa explainer (Kurzgesagt/Vox/whiteboard/3Blue1Brown), breakdown referensi, gerbang anti-PPT. MIT. Butuh uv + ffmpeg + Playwright Chromium (laptop).'
+category: Creative
+include_in_prompt: false

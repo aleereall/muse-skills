@@ -1,0 +1,5 @@
+name: github-pr-workflow
+title: GitHub Pull Request Workflow
+description: 'GitHub PR lifecycle: branch, commit, open, CI, merge.'
+category: Software development
+include_in_prompt: false

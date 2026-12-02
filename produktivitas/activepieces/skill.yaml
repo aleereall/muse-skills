@@ -1,0 +1,5 @@
+name: activepieces
+title: Activepieces — Automation No-Code
+description: Sambung aplikasi/webhook/MCP jadi workflow otomatis. Panduan saja; butuh DB/queue, cek LICENSE dulu.
+category: produktivitas/automation
+include_in_prompt: false

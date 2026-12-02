@@ -1,0 +1,5 @@
+name: motion-canvas
+title: Motion Canvas — Code-to-Video TypeScript
+description: Buat animasi video dengan kode TypeScript + editor live preview; CPU-only, sinkron voice-over.
+category: video-animasi
+include_in_prompt: false

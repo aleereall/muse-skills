@@ -1,0 +1,5 @@
+name: 3d-model-anything
+title: 3D Model Anything Scan Ruangan LiDAR ke Three.js
+description: 'Scan a room with iPhone LiDAR and rebuild it as an editable Three.js scene with an AI agent skill; needs LiDAR iPhone and Xcode.'
+category: Creative
+include_in_prompt: false

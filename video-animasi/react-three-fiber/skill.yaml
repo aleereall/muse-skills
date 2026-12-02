@@ -1,0 +1,5 @@
+name: react-three-fiber
+title: React Three Fiber — React Renderer for three.js
+description: 'React renderer for three.js: build 3D scenes declaratively with JSX components, Canvas, useFrame and pointer events. Layer on top of three.js, not a replacement. Guide only on this VM (needs WebGL/GPU).'
+category: Creative
+include_in_prompt: false

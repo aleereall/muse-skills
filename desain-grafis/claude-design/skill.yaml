@@ -1,0 +1,5 @@
+name: claude-design
+title: Claude Design for CLI/API Agents
+description: Design one-off HTML artifacts (landing, deck, prototype).
+category: Creative
+include_in_prompt: false

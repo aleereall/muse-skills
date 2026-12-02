@@ -1,0 +1,5 @@
+name: github-issues
+title: GitHub Issues Management
+description: Create, triage, label, assign GitHub issues via gh or REST.
+category: Software development
+include_in_prompt: false

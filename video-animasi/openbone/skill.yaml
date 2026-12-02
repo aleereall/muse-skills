@@ -1,0 +1,5 @@
+name: "openbone"
+title: "Open Bone 2D Bone Animation"
+description: "Animasi karakter 2D berbasis tulang + MCP (Open Bone). Panduan saja — repo sangat muda, 2D saja, audit dulu."
+category: "video-animasi"
+include_in_prompt: false

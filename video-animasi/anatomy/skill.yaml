@@ -1,0 +1,5 @@
+name: anatomy
+title: Anatomy — Figur Isometrik Mesin/Sistem (Panduan Saja)
+description: Skill Claude untuk menjelaskan ide sebagai mesin fisik isometrik interaktif (SVG/WebGL/3D, MIT). PANDUAN SAJA — butuh Node 20.10+ dan Chrome untuk checks; tidak jalan di VM ini.
+category: video-animasi
+include_in_prompt: false

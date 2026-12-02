@@ -1,0 +1,5 @@
+name: babylon-js
+title: Babylon.js Game & Rendering Engine 3D for Web
+description: 'Babylon.js 3D game/rendering engine for the web (WebGL2/WebGPU, physics, audio, GUI, XR). Alternative to three.js, batteries included. Guide only on this VM (needs WebGL/GPU).'
+category: Creative
+include_in_prompt: false

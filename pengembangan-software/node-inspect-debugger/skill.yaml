@@ -1,0 +1,5 @@
+name: node-inspect-debugger
+title: Node.js Inspect Debugger
+description: Debug Node.js via --inspect + Chrome DevTools Protocol CLI.
+category: Software development
+include_in_prompt: false

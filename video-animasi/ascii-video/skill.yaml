@@ -1,0 +1,5 @@
+name: ascii-video
+title: ASCII Video Production Pipeline
+description: 'ASCII video: convert video/audio to colored ASCII MP4/GIF.'
+category: Creative
+include_in_prompt: false

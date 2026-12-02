@@ -1,0 +1,5 @@
+name: "browser-use"
+title: "Browser Use AI Browser Agent"
+description: "Run an AI agent in a real browser with Browser Use, using the cloud agent or a local browser with your own model."
+category: "Software development"
+include_in_prompt: false

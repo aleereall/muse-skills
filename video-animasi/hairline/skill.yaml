@@ -1,0 +1,5 @@
+name: hairline
+title: Hairline — Figur Garis Isometrik Interaktif
+description: 33 figur garis isometrik yang merespons pointer (MIT, tanpa dependensi) + skill /hairline-create dan /hairline-adopt. Ilustrasi web, bukan video — nilai sebagai aset SVG/still/thumbnail.
+category: video-animasi
+include_in_prompt: false

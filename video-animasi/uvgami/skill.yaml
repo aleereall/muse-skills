@@ -1,0 +1,5 @@
+name: uvgami
+title: "UVgami — Automatic UV Unwrapping untuk Blender"
+description: "Add-on Blender untuk auto UV unwrap (OptCuts, xatlas, PartUV). GPL-3.0, CI diuji di Blender 5.3. Peringatan: PartUV tidak boleh dipakai komersial (lisensi NVIDIA). Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

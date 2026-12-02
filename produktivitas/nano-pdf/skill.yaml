@@ -1,0 +1,5 @@
+name: nano-pdf
+title: nano-pdf
+description: Edit text in existing PDFs via natural-language prompts.
+category: Work and knowledge
+include_in_prompt: false

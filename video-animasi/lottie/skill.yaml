@@ -1,0 +1,5 @@
+name: lottie
+title: Lottie — Player Animasi Vektor After Effects (JSON)
+description: Render animasi After Effects/Bodymovin JSON di web (SVG/Canvas); player runtime, bukan encoder MP4 — opsional untuk Shorts.
+category: video-animasi
+include_in_prompt: false

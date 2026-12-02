@@ -1,0 +1,5 @@
+name: hermes-agent-skill-authoring
+title: Authoring Hermes-Agent Skills (in-repo)
+description: 'Author in-repo SKILL.md files: frontmatter and structure.'
+category: Software development
+include_in_prompt: false

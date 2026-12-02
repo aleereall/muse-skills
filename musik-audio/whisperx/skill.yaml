@@ -1,0 +1,5 @@
+name: whisperx
+title: WhisperX — Transkrip Timestamp per Kata
+description: Transkripsi otomatis dengan alignment per kata (model tiny/base CPU int8); verifikasi dulu alignment Bahasa Indonesia.
+category: musik-audio
+include_in_prompt: false

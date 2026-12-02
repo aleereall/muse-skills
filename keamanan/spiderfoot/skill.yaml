@@ -1,0 +1,5 @@
+name: spiderfoot
+title: SpiderFoot — OSINT Otomatis
+description: Kumpulkan data OSINT otomatis dari banyak sumber; panduan saja (v4.0 dari 2022); modul aktif hanya in-scope.
+category: keamanan
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: crawl4ai
+title: Crawl4AI — Website jadi Markdown
+description: Ubah website jadi Markdown siap dibaca LLM; panduan saja di VM ini (butuh browser + Docker opsional).
+category: produktivitas/riset
+include_in_prompt: false

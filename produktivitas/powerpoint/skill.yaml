@@ -1,0 +1,5 @@
+name: powerpoint
+title: Powerpoint Skill
+description: Create, read, edit .pptx decks, slides, notes, templates.
+category: Work and knowledge
+include_in_prompt: false

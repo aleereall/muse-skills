@@ -1,0 +1,5 @@
+name: blender-skills
+title: blender-skills — 28 Blender 5.3 Workflows as Agent Skills
+description: '28 tested Blender 5.3 agent skills: modeling, UVs, PBR, baking, rigging, animation, export (Roblox/Unity/Unreal/Godot), rendering and QA. Guide only on this VM (needs Blender 5.2+ on laptop).'
+category: Creative
+include_in_prompt: false

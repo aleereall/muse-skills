@@ -1,0 +1,5 @@
+name: moviepy
+title: MoviePy — Edit Video dengan Kode Python
+description: Potong, gabung, overlay teks/gambar, dan komposit video lewat Python; terverifikasi 2.2.1 di venv video-env VM ini (render klip tes berhasil).
+category: video-animasi
+include_in_prompt: false

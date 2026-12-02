@@ -1,0 +1,5 @@
+name: vork
+title: Vork — Engine 3D/VFX untuk Agen AI (GPU)
+description: 'Engine 3D/VFX headless yang dijalankan agen via kode scene; butuh GPU ray-tracing atau cloud, lisensi preview bukan open source.'
+category: Creative
+include_in_prompt: false

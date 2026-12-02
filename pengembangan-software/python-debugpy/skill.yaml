@@ -1,0 +1,5 @@
+name: python-debugpy
+title: Python Debugger (pdb + debugpy)
+description: 'Debug Python: pdb REPL + debugpy remote (DAP).'
+category: Software development
+include_in_prompt: false

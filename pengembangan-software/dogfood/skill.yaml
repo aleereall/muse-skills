@@ -1,0 +1,5 @@
+name: dogfood
+title: 'Dogfood: Systematic Web Application QA Testing'
+description: 'Exploratory QA of web apps: find bugs, evidence, reports.'
+category: Software development
+include_in_prompt: false

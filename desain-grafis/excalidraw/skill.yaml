@@ -1,0 +1,5 @@
+name: excalidraw
+title: Excalidraw Diagram Skill
+description: Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).
+category: Creative
+include_in_prompt: false

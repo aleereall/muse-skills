@@ -1,0 +1,5 @@
+name: "windows-mcp"
+title: "Windows MCP Desktop Automation"
+description: "Drive a Windows 10 or 11 desktop from an AI agent with Windows-MCP, for UI automation, app control, and QA on the user's own Windows machine."
+category: "Software development"
+include_in_prompt: false

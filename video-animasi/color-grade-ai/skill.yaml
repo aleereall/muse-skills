@@ -1,0 +1,5 @@
+name: color-grade-ai
+title: color-grade-ai — LUT Koreksi Warna (.cube) yang Diukur
+description: 'Skill Claude Code: analisis frame dengan color science klasik, tulis koreksi sebagai LUT .cube untuk Resolve/Premiere/ffmpeg. MIT. Python + Ruby + ffmpeg, jalan di VM. Repo kecil (46 stars).'
+category: Creative
+include_in_prompt: false

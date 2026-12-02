@@ -1,0 +1,5 @@
+name: xurl
+title: xurl — X (Twitter) API via the Official CLI
+description: 'X/Twitter via xurl CLI: raw post search, posting, DM, media.'
+category: Social media
+include_in_prompt: false

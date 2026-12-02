@@ -1,0 +1,5 @@
+name: docling
+title: Docling — Baca Dokumen Lengkap
+description: Konversi PDF/DOCX/PPTX ke Markdown/JSON terstruktur (tabel ikut kebaca). Panduan saja, butuh RAM 2-8 GB.
+category: produktivitas
+include_in_prompt: false

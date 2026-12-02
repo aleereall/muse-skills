@@ -1,0 +1,5 @@
+name: hermes-agent
+title: Hermes Agent
+description: Use, configure, theme, extend, and orchestrate Hermes Agent.
+category: Software development
+include_in_prompt: false

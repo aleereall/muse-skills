@@ -1,0 +1,5 @@
+name: simplify-code
+title: Simplify Code — Parallel Review & Cleanup
+description: Parallel 4-agent cleanup of recent code changes.
+category: Software development
+include_in_prompt: false

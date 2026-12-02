@@ -1,0 +1,5 @@
+name: sverchok
+title: "Sverchok — Parametric Node-Based Geometry untuk Blender"
+description: "Add-on Blender parametric modeling 600+ node (visual programming geometri). GPL-3.0, 2.591 stars, dukungan 5.2+ (Nov 2026). Bukan tool karakter — untuk prop & set prosedural. Panduan saja, pakai di laptop."
+category: "video-animasi"
+include_in_prompt: false

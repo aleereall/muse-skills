@@ -1,0 +1,5 @@
+name: hyperframes
+title: HyperFrames — HTML to Video
+description: 'HeyGen HyperFrames: HTML+GSAP compositions rendered to MP4; data-start/duration contract, paused-timeline seek pattern, Rendi 7-step workflow, VM render path without headless Chrome.'
+category: Creative
+include_in_prompt: false

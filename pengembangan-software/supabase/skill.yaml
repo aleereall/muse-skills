@@ -1,0 +1,5 @@
+name: "supabase"
+title: "Supabase — Backend: Database, Auth, Storage"
+description: "Backend Postgres + auth + storage lewat Supabase Cloud (bukan self-host): setup project, client, dan RLS dari hari pertama. Jangan tulis service_role key di mana pun."
+category: "pengembangan-software"
+include_in_prompt: false

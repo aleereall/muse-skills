@@ -1,0 +1,5 @@
+name: comfyui
+title: ComfyUI
+description: Generate images, video, and audio via diffusion workflows.
+category: Creative
+include_in_prompt: false

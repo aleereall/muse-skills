@@ -1,0 +1,5 @@
+name: rembg
+title: rembg — Hapus Background Gambar (CPU)
+description: Hapus background gambar via CLI/library Python di CPU; wajib pakai model u2netp atau isnet-general-use (aman komersial).
+category: desain-grafis
+include_in_prompt: false

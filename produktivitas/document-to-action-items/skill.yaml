@@ -1,0 +1,5 @@
+name: document-to-action-items
+title: Document to Action Items
+description: Extract cited obligations, deadlines, tasks from documents.
+category: Work and knowledge
+include_in_prompt: false

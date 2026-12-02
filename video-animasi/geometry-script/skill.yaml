@@ -1,0 +1,5 @@
+name: geometry-script
+title: Geometry Script — API Python untuk Geometry Nodes, Shader & Compositor Blender
+description: 'Tulis Geometry Nodes, shader, material, world, dan compositor Blender sebagai kode Python bertipe (@tree, @shader, @material, @compositor) yang di-generate jadi node tree. Butuh Blender 5.2+ di laptop; panduan saja di VM ini.'
+category: Creative
+include_in_prompt: false

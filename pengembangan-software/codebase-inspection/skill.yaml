@@ -1,0 +1,5 @@
+name: codebase-inspection
+title: Codebase Inspection with pygount
+description: 'Inspect codebases w/ pygount: LOC, languages, ratios.'
+category: Software development
+include_in_prompt: false

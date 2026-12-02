@@ -1,0 +1,5 @@
+name: gsap
+title: GSAP Animation Engine
+description: 'GSAP timeline/tween/easing core of the HyperFrames video workflow; paused timeline + seek per frame pattern.'
+category: Creative
+include_in_prompt: false

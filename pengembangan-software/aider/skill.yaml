@@ -1,0 +1,5 @@
+name: "aider"
+title: "Aider — Pair Programming di Terminal"
+description: "Edit kode bareng AI dari terminal (CLI pair programming, git-centric): install aider-chat, atur API key LLM, dan review diff sebelum commit."
+category: "pengembangan-software"
+include_in_prompt: false

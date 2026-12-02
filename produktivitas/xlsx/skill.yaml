@@ -1,0 +1,5 @@
+name: xlsx
+title: XLSX Skill
+description: Create, read, edit Excel .xlsx spreadsheets and CSVs.
+category: Work and knowledge
+include_in_prompt: false

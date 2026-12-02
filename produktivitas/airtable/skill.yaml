@@ -1,0 +1,5 @@
+name: airtable
+title: Airtable — Bases, Tables & Records
+description: Airtable REST API via curl. Records CRUD, filters, upserts.
+category: Work and knowledge
+include_in_prompt: false

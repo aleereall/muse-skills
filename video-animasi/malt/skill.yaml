@@ -1,0 +1,5 @@
+name: malt
+title: Malt — Renderer Real-Time NPR / Anime untuk Blender
+description: 'Framework render real-time open-source untuk stylized/NPR di Blender (BlenderMalt): toon shading, rim light, light groups, line rendering, shader GLSL + pipeline Python. Panduan saja, butuh Blender + OpenGL 4.5 + GPU di laptop.'
+category: Creative
+include_in_prompt: false

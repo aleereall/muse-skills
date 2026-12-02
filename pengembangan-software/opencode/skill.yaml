@@ -1,0 +1,5 @@
+name: opencode
+title: OpenCode CLI
+description: Delegate coding to OpenCode CLI (features, PR review).
+category: Software development
+include_in_prompt: false

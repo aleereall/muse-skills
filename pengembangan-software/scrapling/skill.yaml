@@ -1,0 +1,5 @@
+name: scrapling
+title: Scrapling — Scraper Web Dinamis
+description: Scraping website dinamis dengan output Markdown bersih; panduan saja di VM ini.
+category: produktivitas/riset
+include_in_prompt: false

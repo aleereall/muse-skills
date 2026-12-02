@@ -1,0 +1,5 @@
+name: obsidian
+title: Obsidian Vault
+description: Read, search, create, and edit notes in the Obsidian vault.
+category: Work and knowledge
+include_in_prompt: false

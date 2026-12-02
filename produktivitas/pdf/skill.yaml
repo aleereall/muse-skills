@@ -1,0 +1,5 @@
+name: pdf
+title: PDF Skill
+description: Create, merge, split, fill, and secure PDF files.
+category: Work and knowledge
+include_in_prompt: false

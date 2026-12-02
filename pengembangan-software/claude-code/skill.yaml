@@ -1,0 +1,5 @@
+name: claude-code
+title: Claude Code — Hermes Orchestration Guide
+description: Delegate coding to Claude Code CLI (features, PRs).
+category: Software development
+include_in_prompt: false

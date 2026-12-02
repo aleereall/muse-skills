@@ -1,0 +1,5 @@
+name: lemo-opuscar
+title: Lemo OpusCar — Produksi Film via Claude Opus (Panduan Saja)
+description: Panduan produksi film pendek via Claude Opus 5.5; 1 film ~30-60 menit + token besar, docs CC BY-NC 4.0.
+category: video-animasi
+include_in_prompt: false

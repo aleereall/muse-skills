@@ -1,0 +1,5 @@
+name: codex
+title: Codex CLI
+description: Delegate coding to OpenAI Codex CLI (features, PRs).
+category: Software development
+include_in_prompt: false

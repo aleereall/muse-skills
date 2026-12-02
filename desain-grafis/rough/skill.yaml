@@ -1,0 +1,5 @@
+name: rough
+title: Rough.js Sketchy Hand-Drawn Graphics
+description: 'Tiny MIT library that draws any shape in a sketchy hand-drawn style on Canvas or SVG; the sketchbook look for diagrams and doodles.'
+category: Creative
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: openverse
+title: Openverse API — SFX dan Musik Gratis Berlisensi Terbuka
+description: Cari dan unduh SFX/ambience/musik CC dari Openverse (Freesound/Wikimedia/Jamendo) tanpa API key, dengan SOP lisensi + CREDITS.md.
+category: video-animasi
+include_in_prompt: false

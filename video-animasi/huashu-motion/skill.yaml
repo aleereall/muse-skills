@@ -1,0 +1,5 @@
+name: huashu-motion
+title: huashu-motion — Launch Film + Komposer Musik
+description: 'Skill launch film kelas komersial: 20 bahasa gerak terukur, komposer musik (notasi ABC + sampel asli), editor tunjuk-frame, check/QA gates. MIT. Butuh Node 22+ + Chrome (laptop, teruji macOS).'
+category: Creative
+include_in_prompt: false

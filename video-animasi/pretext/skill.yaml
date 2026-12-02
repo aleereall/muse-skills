@@ -1,0 +1,5 @@
+name: pretext
+title: Pretext Creative Demos
+description: Build creative browser demos with DOM-free text layout.
+category: Creative
+include_in_prompt: false

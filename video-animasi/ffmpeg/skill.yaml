@@ -1,0 +1,5 @@
+name: ffmpeg
+title: FFmpeg — Encoding dan Delivery (Resep Baku + QC)
+description: Resep baku delivery video (mux VO+SFX+musik, loudnorm, 1080x1920/1920x1080, libx264 yuv420p + faststart) dan QC ffprobe; terinstall 8.1.2 di VM.
+category: video-animasi
+include_in_prompt: false

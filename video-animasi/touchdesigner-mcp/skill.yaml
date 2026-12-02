@@ -1,0 +1,5 @@
+name: touchdesigner-mcp
+title: TouchDesigner Integration (twozero MCP)
+description: Control TouchDesigner via twozero MCP.
+category: Creative
+include_in_prompt: false

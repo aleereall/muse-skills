@@ -1,0 +1,5 @@
+name: spike
+title: Spike
+description: Throwaway experiments to validate an idea before build.
+category: Software development
+include_in_prompt: false

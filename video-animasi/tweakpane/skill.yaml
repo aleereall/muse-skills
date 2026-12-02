@@ -1,0 +1,5 @@
+name: tweakpane
+title: Tweakpane Live Parameter Tuning
+description: 'Compact GUI for fine-tuning scene parameters live in the browser preview; remove before final render.'
+category: Creative
+include_in_prompt: false

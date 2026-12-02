@@ -1,0 +1,5 @@
+name: requesting-code-review
+title: Pre-Commit Code Verification
+description: 'Pre-commit review: security scan, quality gates, auto-fix.'
+category: Software development
+include_in_prompt: false
