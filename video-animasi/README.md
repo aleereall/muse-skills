@@ -23,7 +23,7 @@ Skill di kategori ini: **94**.
 | [davinci-mcp](davinci-mcp/) | > PANDUAN SAJA — butuh DaVinci Resolve (Free) terinstall di laptop user + Python 3.10+ + ffmpeg. Repo ini kecil (38 stars): belum teruji ... |
 | [effectcraft](effectcraft/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop; render berat jalan di laptop user (Windows x64). Jangan coba install atau rende... |
 | [ffmpeg](ffmpeg/) | > Verdict: wajib — fondasi tahap akhir semua video. |
-| [forma](forma/) | Modeling 3D tanpa GPU dengan engine Forma (Rust): skrip Forma-Pipe menjadi solid watertight, ekspor .glb/.step/.3mf/.stl, render pratinjau dan gambar teknik SVG. |
+| [forma](forma/) | Forma adalah engine modeling 3D headless berbasis Rust murni, dibuat untuk AI agent — pengganti ringan workflow bpy (headless Blender) un... |
 | [friction](friction/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop Qt; render jalan di laptop user (Windows). Jangan coba install atau render di VM... |
 | [geometry-script](geometry-script/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender 5.2 atau lebih baru di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GP... |
 | [gsap](gsap/) | Library animasi JavaScript untuk menganimasikan "apa pun yang bisa disentuh JavaScript": CSS, SVG, canvas, React, Vue, WebGL, warna, stri... |
@@ -71,7 +71,7 @@ Skill di kategori ini: **94**.
 | [remotion-skills](remotion-skills/) | > Status: skill Markdown siap dipakai; render Remotion butuh Node.js + |
 | [rife](rife/) | > PANDUAN SAJA — tidak jalan di VM ini. RIFE butuh GPU + PyTorch/CUDA (README: 30+ FPS untuk interpolasi 2X 720p di GPU 2080Ti). VM ini t... |
 | [roblox-animation](roblox-animation/) | > Dua dunia, jangan dicampur. Dunia 1 (jalur utama user): video Shorts bergaya |
-| [roblox-blender-animation](roblox-blender-animation/) | Pipeline produksi animasi karakter Roblox lewat Blender end to end: story/shotlist, modeling R15, rigging & skinning, animasi, export ke Studio (.rbxanim/FBX), publish asset ID, sampai playback AnimationTrack di Luau — dengan 8 gate, 3 script pemeriksa Blender, dan template. |
+| [roblox-blender-animation](roblox-blender-animation/) | name: roblox-blender-animation |
 | [spring-bones](spring-bones/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
 | [stickman-video-director](stickman-video-director/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh budget Google Flow/API + langganan agent. |
 | [sverchok](sverchok/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
@@ -92,7 +92,7 @@ Skill di kategori ini: **94**.
 | [uvgami](uvgami/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Eng... |
 | [vid2anim](vid2anim/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Python 3.10–3.12 + (opsional) Blender di laptop/PC user. Engine MediaPipe jalan 100% CPU; e... |
 | [video-encoding-quality](video-encoding-quality/) | > PANDUAN SAJA — pengukuran dan encode jalan di laptop user. FFmpeg di VM ini kemungkinan tidak dikompilasi dengan libvmaf/libsvtav1; jan... |
-| [video-production-playbook](video-production-playbook/) | Alur produksi video dengan agen AI: pilih jalur generatif atau kode per shot, rantai segmen 10 detik, satu variabel per iterasi, finishing dan QC. |
+| [video-production-playbook](video-production-playbook/) | > Markdown saja, tanpa runtime. Skill ini memilih jalur dan mengatur alurnya; langkah teknis merujuk ke skill lain di kategori ini. |
 | [video-shotcraft](video-shotcraft/) | > PANDUAN SAJA — render butuh Node + Remotion + headless Chrome, jadi jalan di laptop user, bukan di VM ini (tanpa Chrome). Kartu resep s... |
 | [video-use](video-use/) | Skill editor video berbasis percakapan: taruh footage mentah di satu folder, ajak agen ngobrol, dapat final.mp4. Tanpa preset, tanpa menu... |
 | [vork](vork/) | Engine 3D dan VFX headless yang dirancang untuk dijalankan agen AI, bukan manusia lewat editor. Agen menulis seluruh scene sebagai kode (... |
