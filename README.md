@@ -1,6 +1,6 @@
 # Koleksi Skill Muse
 
-Kumpulan **220 skill custom** untuk Muse (Meta AI agent) — workflow, panduan, dan playbook yang dikumpulkan dari riset GitHub, X, dan sumber lain, lalu dibedah kritis sebelum dipasang.
+Kumpulan **221 skill custom** untuk Muse (Meta AI agent) — workflow, panduan, dan playbook yang dikumpulkan dari riset GitHub, X, dan sumber lain, lalu dibedah kritis sebelum dipasang.
 
 Skill bawaan Muse (57 skill) **tidak** termasuk di repo ini — yang ada di sini hanya skill custom.
 
@@ -13,12 +13,12 @@ Skill bawaan Muse (57 skill) **tidak** termasuk di repo ini — yang ada di sini
 | [Pengembangan Software](pengembangan-software/) | 47 |
 | [Produktivitas](produktivitas/) | 27 |
 | [Bisnis & Pemasaran](bisnis-pemasaran/) | 7 |
-| [Musik & Audio](musik-audio/) | 6 |
+| [Musik & Audio](musik-audio/) | 7 |
 | [Game Dev](game-dev/) | 5 |
 | [Keamanan](keamanan/) | 5 |
 | [Penulisan & Konten](penulisan-konten/) | 5 |
 | [Lainnya](lainnya/) | 5 |
-| **Total** | **220** |
+| **Total** | **221** |
 
 ## Cara pakai
 

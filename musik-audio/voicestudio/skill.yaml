@@ -1,0 +1,5 @@
+name: voicestudio
+title: VoiceStudio — Studio Suara Lokal (TTS, Clone Suara, Dubbing, Transkripsi)
+description: Studio suara open-source yang jalan di perangkat sendiri: text-to-speech, voice cloning, voice design, dubbing video, transkripsi, dan server MCP untuk agen. Perlu GPU untuk kecepatan; lisensi model default non-komersial.
+category: musik-audio
+include_in_prompt: false
