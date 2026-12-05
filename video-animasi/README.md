@@ -1,6 +1,6 @@
 # Video & Animasi
 
-Skill di kategori ini: **93**.
+Skill di kategori ini: **94**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -23,6 +23,7 @@ Skill di kategori ini: **93**.
 | [davinci-mcp](davinci-mcp/) | > PANDUAN SAJA — butuh DaVinci Resolve (Free) terinstall di laptop user + Python 3.10+ + ffmpeg. Repo ini kecil (38 stars): belum teruji ... |
 | [effectcraft](effectcraft/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop; render berat jalan di laptop user (Windows x64). Jangan coba install atau rende... |
 | [ffmpeg](ffmpeg/) | > Verdict: wajib — fondasi tahap akhir semua video. |
+| [forma](forma/) | Modeling 3D tanpa GPU dengan engine Forma (Rust): skrip Forma-Pipe menjadi solid watertight, ekspor .glb/.step/.3mf/.stl, render pratinjau dan gambar teknik SVG. |
 | [friction](friction/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop Qt; render jalan di laptop user (Windows). Jangan coba install atau render di VM... |
 | [geometry-script](geometry-script/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender 5.2 atau lebih baru di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GP... |
 | [gsap](gsap/) | Library animasi JavaScript untuk menganimasikan "apa pun yang bisa disentuh JavaScript": CSS, SVG, canvas, React, Vue, WebGL, warna, stri... |

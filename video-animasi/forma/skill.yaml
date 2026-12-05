@@ -1,0 +1,5 @@
+name: forma
+title: Forma — Modeling 3D Watertight untuk Agen
+description: Modeling 3D tanpa GPU dengan engine Forma (Rust): skrip Forma-Pipe menjadi solid watertight, ekspor .glb/.step/.3mf/.stl, render pratinjau dan gambar teknik SVG.
+category: video-animasi
+include_in_prompt: false
