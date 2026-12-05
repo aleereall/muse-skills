@@ -1,0 +1,5 @@
+name: video-production-playbook
+title: Video Production Playbook — Pilih Jalur, Rantai 10 Detik, Finishing
+description: Alur kerja membuat video dengan agen AI tanpa prompt gacha: pilih jalur generatif atau kode, pecah per segmen 10 detik dengan frame terakhir, ubah satu variabel per iterasi, lalu finishing dengan upscale, RIFE, FFmpeg dan QC.
+category: video-animasi
+include_in_prompt: false

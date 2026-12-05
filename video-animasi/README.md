@@ -1,6 +1,6 @@
 # Video & Animasi
 
-Skill di kategori ini: **92**.
+Skill di kategori ini: **93**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -91,6 +91,7 @@ Skill di kategori ini: **92**.
 | [uvgami](uvgami/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Eng... |
 | [vid2anim](vid2anim/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Python 3.10–3.12 + (opsional) Blender di laptop/PC user. Engine MediaPipe jalan 100% CPU; e... |
 | [video-encoding-quality](video-encoding-quality/) | > PANDUAN SAJA — pengukuran dan encode jalan di laptop user. FFmpeg di VM ini kemungkinan tidak dikompilasi dengan libvmaf/libsvtav1; jan... |
+| [video-production-playbook](video-production-playbook/) | Alur produksi video dengan agen AI: pilih jalur generatif atau kode per shot, rantai segmen 10 detik, satu variabel per iterasi, finishing dan QC. |
 | [video-shotcraft](video-shotcraft/) | > PANDUAN SAJA — render butuh Node + Remotion + headless Chrome, jadi jalan di laptop user, bukan di VM ini (tanpa Chrome). Kartu resep s... |
 | [video-use](video-use/) | Skill editor video berbasis percakapan: taruh footage mentah di satu folder, ajak agen ngobrol, dapat final.mp4. Tanpa preset, tanpa menu... |
 | [vork](vork/) | Engine 3D dan VFX headless yang dirancang untuk dijalankan agen AI, bukan manusia lewat editor. Agen menulis seluruh scene sebagai kode (... |
