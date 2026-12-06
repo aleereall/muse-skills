@@ -67,6 +67,8 @@ LibreOffice implements fewer functions than Excel, and one it cannot evaluate be
 - **Merged cells: write the top-left anchor only.** Every other cell in the range is a `MergedCell` whose `.value` is read-only.
 - **`.xlsm` loses its macros unless you pass `keep_vba=True`** to `load_workbook`.
 - **A sheet name containing a space must be quoted** in a cross-sheet reference: `='Assumptions Inputs'!$B$5`. Unquoted, it evaluates to `#VALUE!`.
+- **On every new chart, set `chart.roundedCorners = False`**, and `.overlay = False` on the legend and on each title you add. On charts with axes (not pie or doughnut), set `chart.x_axis.delete = False` and `chart.y_axis.delete = False`. Otherwise Excel may round the frame, draw a title or legend over the plot, or hide the axes.
+- **With a `DateAxis`, set `chart.y_axis.crossAx = 500`**, or Excel may offer to repair the file.
 
 ## Financial models
 

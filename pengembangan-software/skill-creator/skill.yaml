@@ -1,0 +1,5 @@
+name: skill-creator
+title: Skill Creator — Membuat, Menguji, dan Memperbaiki Skill
+description: Alur membuat skill baru atau memperbaiki skill lama dengan uji prompt, asersi, benchmark, dan optimasi deskripsi. Skrip lengkap ada di repo upstream anthropics/skills.
+category: pengembangan-software
+include_in_prompt: false

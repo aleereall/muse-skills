@@ -1,0 +1,5 @@
+name: nuwa-skill
+title: 女娲 Nuwa — Menyuling Cara Berpikir Tokoh menjadi Skill
+description: Menyuling cara berpikir seseorang dari materi publik menjadi skill yang bisa dipanggil agen (model mental, heuristik, gaya bicara, batasan). Skill lengkapnya ada di repo upstream alchaincyf/nuwa-skill.
+category: produktivitas
+include_in_prompt: false

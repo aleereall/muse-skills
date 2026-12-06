@@ -1,0 +1,5 @@
+name: last30days
+title: last30days — Riset Topik 30 Hari Terakhir
+description: Meneliti apa yang dibicarakan orang tentang sebuah topik dalam 30 hari terakhir lintas sumber, lalu menyusun laporan dengan kutipan. Engine dan referensi lengkap ada di repo upstream mvanhorn/last30days-skill.
+category: bisnis-pemasaran
+include_in_prompt: false

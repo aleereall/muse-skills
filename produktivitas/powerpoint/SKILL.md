@@ -152,6 +152,10 @@ Choose colors that match your topic — don't default to generic blue. Use these
 | Body text | 14-16pt |
 | Captions | 10-12pt muted |
 
+- **Safe fonts** (render true-to-width in QA and ship with Office): Arial, Calibri, Cambria, Times New Roman, Courier New, Bookman Old Style, Century Schoolbook. Use these where fit matters.
+- **QA-unreliable fonts** (LibreOffice substitutes different widths, so overflow checks can be wrong): Georgia, Trebuchet MS, Impact, Arial Black, Garamond, Consolas, Palatino Linotype. Leave ~10% slack in their containers and don't trust the preview's text fit.
+- **Never default to Aptos.** It has no metric-compatible substitute here and is missing from older Office installs.
+
 ### Spacing
 
 - 0.5" minimum margins

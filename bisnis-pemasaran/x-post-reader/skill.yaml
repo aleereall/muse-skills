@@ -1,0 +1,5 @@
+name: x-post-reader
+title: x-post-reader — Baca X/Twitter tanpa Login atau API Key
+description: Membaca post, balasan, thread, timeline, trending, dan pencarian di X/Twitter tanpa login atau API key, lewat mirror publik. Skill lengkapnya ada di repo upstream escape9th/x-post-reader.
+category: bisnis-pemasaran
+include_in_prompt: false

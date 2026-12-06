@@ -1,6 +1,6 @@
 # Produktivitas
 
-Skill di kategori ini: **27**.
+Skill di kategori ini: **28**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -24,6 +24,7 @@ Skill di kategori ini: **27**.
 | [mineru](mineru/) | MinerU (dulu "Magic-PDF") mengubah PDF yang rumit — rumus matematika, tabel, gambar, layout multi-kolom — jadi Markdown/JSON yang rapi. K... |
 | [nano-pdf](nano-pdf/) | Edit PDFs using natural-language instructions. Point it at a page and describe what to change. For structural PDF work (merge, split, for... |
 | [notion](notion/) | Talk to Notion two ways. Same integration token works for both — pick by what's available. |
+| [nuwa-skill](nuwa-skill/) | 女娲 Nuwa: menyuling cara berpikir tokoh dari materi publik menjadi skill yang bisa dipanggil agen (model mental, heuristik, gaya bicara). |
 | [obsidian](obsidian/) | Use this skill for filesystem-first Obsidian vault work: reading notes, listing notes, searching note files, creating notes, appending co... |
 | [ocr-and-documents](ocr-and-documents/) | For DOCX: see the docx skill (create/edit) or use python-docx for structured reads. |
 | [pdf](pdf/) | Create, combine, split, transform, and secure PDF files — merging, page manipulation, form filling, watermarks, encryption, and text/tabl... |
