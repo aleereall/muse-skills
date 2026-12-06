@@ -10,7 +10,7 @@ Skill bawaan Muse (57 skill) **tidak** termasuk di repo ini — yang ada di sini
 |---|---|
 | [Video & Animasi](video-animasi/) | 94 |
 | [Desain Grafis](desain-grafis/) | 19 |
-| [Pengembangan Software](pengembangan-software/) | 47 |
+| [Pengembangan Software](pengembangan-software/) | 48 |
 | [Produktivitas](produktivitas/) | 28 |
 | [Bisnis & Pemasaran](bisnis-pemasaran/) | 9 |
 | [Musik & Audio](musik-audio/) | 7 |

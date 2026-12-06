@@ -1,6 +1,6 @@
 # Pengembangan Software
 
-Skill di kategori ini: **47**.
+Skill di kategori ini: **48**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -43,6 +43,7 @@ Skill di kategori ini: **47**.
 | [searxng](searxng/) | SearXNG adalah mesin pencari open-source yang bisa di-host sendiri. Ia meneruskan query ke banyak mesin pencari (Google, Bing, DuckDuckGo... |
 | [serving-llms-vllm](serving-llms-vllm/) | Use when deploying production LLM APIs, optimizing inference latency/throughput, or serving models with limited GPU memory. Supports Open... |
 | [simplify-code](simplify-code/) | Review your recent code changes with four focused reviewers running in |
+| [skill-creator](skill-creator/) | Alur membuat skill baru atau memperbaiki skill lama dengan uji prompt, asersi, benchmark, dan optimasi deskripsi. |
 | [spike](spike/) | Use this skill when the user wants to feel out an idea before committing to a real build — validating feasibility, comparing approaches, ... |
 | [stagehand](stagehand/) | - Use this skill when the user asks to pull structured data from a site, drive a logged-in web app, or build a browser agent in TypeScrip... |
 | [supabase](supabase/) | - Pakai skill ini saat user minta backend cepat: database Postgres, login/auth, storage file, atau API otomatis — tanpa nulis server send... |
