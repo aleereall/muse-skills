@@ -1,6 +1,6 @@
 # Video & Animasi
 
-Skill di kategori ini: **94**.
+Skill di kategori ini: **95**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -19,6 +19,7 @@ Skill di kategori ini: **94**.
 | [cinetic](cinetic/) | Agent skill yang membuat coding agent menyutradarai film pendek (bukan sekadar menyusun komponen animasi). Dibangun untuk dua film yang p... |
 | [color-grade-ai](color-grade-ai/) | > Bisa jalan di VM ini (Python + Ruby + ffmpeg, tanpa GPU, tanpa API key). Repo kecil (46 stars) dan sepi sejak Agustus 2026 — pakai meto... |
 | [comfyui](comfyui/) | Generate images, video, audio, and 3D content through ComfyUI using the |
+| [concat](concat/) | Editor video gratis yang berjalan lokal dengan server MCP bawaan: agen bisa memotong, memberi caption, mengatur keyframe, dan mengekspor. Beta; pasang di laptop. |
 | [d3](d3/) | D3.js (Data-Driven Documents) adalah library JavaScript untuk membuat visualisasi data kustom di browser — mengikat data ke elemen DOM/SV... |
 | [davinci-mcp](davinci-mcp/) | > PANDUAN SAJA — butuh DaVinci Resolve (Free) terinstall di laptop user + Python 3.10+ + ffmpeg. Repo ini kecil (38 stars): belum teruji ... |
 | [effectcraft](effectcraft/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop; render berat jalan di laptop user (Windows x64). Jangan coba install atau rende... |

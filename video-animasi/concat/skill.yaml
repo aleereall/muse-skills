@@ -1,0 +1,5 @@
+name: concat
+title: Concat — Editor Video Open-Source dengan Server MCP
+description: Editor video gratis yang berjalan lokal dengan server MCP bawaan: agen bisa memotong, memberi caption, mengatur keyframe, dan mengekspor. Beta; pasang di laptop.
+category: video-animasi
+include_in_prompt: false
