@@ -1,5 +1,5 @@
 name: forma
-title: Forma — Modeling 3D Watertight untuk Agen
-description: Modeling 3D tanpa GPU dengan engine Forma (Rust): skrip Forma-Pipe menjadi solid watertight, ekspor .glb/.step/.3mf/.stl, render pratinjau dan gambar teknik SVG.
+title: Forma — Prototyping Prop/Set 3D Tanpa Blender
+description: 'Forma: engine modeling 3D headless pure-Rust (~1,7 MB, GPL-3.0) untuk prototyping prop/set blocky via bahasa Forma-Pipe; eval milidetik tanpa GPU, ekspor .glb/.stl/.obj/.step + render PNG dan blueprint SVG; dites di VM via npx (flange + pos ronda, WT=ok NM=0).'
 category: video-animasi
 include_in_prompt: false
