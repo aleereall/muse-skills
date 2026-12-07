@@ -8,7 +8,7 @@ Muse tidak mencari di X secara bawaan (pencarian sosialnya mencakup Instagram, F
 
 - Repo: https://github.com/kgmkm/muse-grok-x-search
 - Lisensi: MIT
-- Angka bintang (sekitar 598) diambil dari GitHub pada 5 Des 2026.
+- Angka bintang (621) dari halaman repo saat terakhir diperiksa; angka ini berubah.
 - Upstream menyebut sudah diuji di lingkungan Muse pada 1 Nov 2026. Belum saya uji ulang.
 
 ## Kebutuhan
@@ -24,9 +24,11 @@ Jangan pakai Grok Build 2.x ("unified", termasuk 2.0.1 dan 2.0.5). Menurut upstr
 
 ## Pasang dan cek login
 
-1. Jika `grok` belum ada, pasang dengan installer resmi dari x.ai. Baca skripnya dulu dan pastikan hanya menulis di folder home.
-2. Jalankan `export PATH="$HOME/.grok/bin:$PATH"` sebelum memakai shell.
-3. Cek status dengan `grok models`:
+1. Simpan `SKILL.md` dan `skill.yaml` di `~/workspace/custom-skills/grok_x_search/`.
+2. Jika `grok` belum ada, pasang dengan installer resmi dari x.ai. Baca skripnya dulu dan pastikan hanya menulis di folder home.
+3. Jalankan `export PATH="$HOME/.grok/bin:$PATH"` sebelum memakai shell.
+4. Cek versi dengan `grok --version`. Harus 1.x; kalau 2.x, ikuti peringatan di atas.
+5. Cek status dengan `grok models`:
    - "You are logged in with grok.com" berarti siap.
    - "You are not authenticated" berarti sesi habis. Pencarian akan gagal dengan "Not signed in".
 
@@ -57,6 +59,8 @@ Prompt harus memuat:
 - Bahasa yang sama dengan pengguna.
 
 Hasil pencarian sekitar 26 detik untuk topik yang sempit (menurut upstream). Simpan keluarannya ke file di workspace jika layak dibaca lagi.
+
+Setelah login berhasil, jalankan satu pencarian uji yang sempit (misalnya nama akun pengguna sendiri dan rentang satu minggu) untuk memastikan jalurnya hidup. Jika hasilnya "Not signed in", ulangi login; jika "not found", perlebar kata kunci atau rentang tanggal.
 
 ## Contoh permintaan
 

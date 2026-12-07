@@ -1,0 +1,5 @@
+name: pyscenedetect
+title: PySceneDetect — Deteksi Potongan Adegan (Panduan Saja)
+description: Cari setiap cut dan fade dalam video lalu potong per adegan (CLI scenedetect, BSD-3). Butuh Python dan ffmpeg; belum dites di VM ini.
+category: video-animasi
+include_in_prompt: false

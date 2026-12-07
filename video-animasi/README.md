@@ -1,6 +1,6 @@
 # Video & Animasi
 
-Skill di kategori ini: **95**.
+Skill di kategori ini: **97**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -10,6 +10,7 @@ Skill di kategori ini: **95**.
 | [anime-js](anime-js/) | Anime.js adalah library animasi JavaScript yang ringan untuk menganimasikan CSS, SVG, atribut DOM, dan objek JavaScript biasa lewat satu ... |
 | [ascii-video](ascii-video/) | Use when users request: ASCII video, text art video, terminal-style video, character art animation, retro text visualization, audio visua... |
 | [babylon-js](babylon-js/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh browser dengan WebGL/WebGPU (laptop) dan/atau headless Chrome untuk render frame. Jangan co... |
+| [auto-editor](auto-editor/) | > PANDUAN SAJA — belum dites di VM ini. Potong bagian hening otomatis dari video dan audio, dengan ekspor ke editor lain. |
 | [blender](blender/) | > PANDUAN SAJA — tidak jalan di VM ini. Blender tidak terinstall di VM ini (which blender kosong), VM tanpa GPU, RAM tersedia ~600 MB. Re... |
 | [blender-mcp](blender-mcp/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh Blender 3.0+ di laptop + Python 3.10+. |
 | [blender-mcp-assembly-skill](blender-mcp-assembly-skill/) | > PANDUAN SAJA — tidak jalan di VM ini. Ini lapisan aturan kerja di atas blender-mcp (server MCP yang sudah ada), bukan server/aplikasi s... |
@@ -61,6 +62,7 @@ Skill di kategori ini: **95**.
 | [pixijs](pixijs/) | PixiJS adalah creation engine / renderer 2D untuk web: menggambar sprite, bentuk, dan teks ke canvas lewat GPU (WebGL, opsional WebGPU) d... |
 | [pretext](pretext/) | @chenglou/pretext is a 15KB zero-dependency TypeScript library by Cheng Lou (React core, ReasonML, Midjourney) for DOM-free multiline tex... |
 | [psk-psa](psk-psa/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
+| [pyscenedetect](pyscenedetect/) | > PANDUAN SAJA — belum dites di VM ini. Cari setiap cut dan fade dalam video, lalu potong per adegan. |
 | [raea](raea/) | > EKSPERIMENTAL — PANDUAN SAJA. Butuh GPU (DirectX 12/Vulkan) + app/CLI-nya, jadi HANYA jalan di laptop user, TIDAK jalan di VM ini (tanp... |
 | [rea-video](rea-video/) | > Jalan di VM ini untuk analisis offline (ffmpeg + Python, tanpa model vision). Butuh kunci API model vision (Gemini/Doubao) hanya kalau ... |
 | [react-postprocessing](react-postprocessing/) | Wrapper React untuk library postprocessing (pmndrs), khusus @react-three/fiber. Menambah efek layar (screen-space) setelah tiap frame 3D ... |

@@ -35,6 +35,36 @@ Cara resmi saat ini (README repo, Nov 2026) — **jangan clone manual + pasang a
 - Tanpa GPU khusus untuk scene ringan; render Cycles berat tetap butuh GPU.
 - Inti (scene/objek/material/render): tanpa API key, tanpa akun. **Pengecualian:** generate model 3D via AI (Meshy, Tripo, Hunyuan3D, Hyper3D Rodin) dan World Labs butuh API key sendiri, atau paket Premium repo (tanpa bawa key sendiri) — klaim lama "tanpa API key" hanya berlaku untuk inti.
 
+## Alternatif: rust-blender-mcp (versi Rust)
+
+Ada versi yang ditulis ulang dalam Rust, untuk Blender 4.2+: https://github.com/EL4CTEO/rust-blender-mcp (publisher **EL4CTEO**, bukan ahujasid). Paket: npm `@el4cteo/rust-blender-mcp` atau crates.io `rust-blender-mcp`. Status saat diperiksa: **Apache-2.0**, ~716 stars, 73 commit, 44 fork.
+
+Klaim dari repo (belum diverifikasi di sini, Blender tidak ada di VM):
+- **21 tool bertipe** untuk modeling, material, UV, bake, animasi, render, dan ekspor. Postingan X menyebut 26 tool; angka itu tidak cocok dengan README.
+- `batch` menjalankan sampai 200 tool dalam satu panggilan, semua atau tidak sama sekali. Tiap perubahan jadi satu langkah undo dan di-rollback bila gagal.
+- Render dan pemeriksaan visual (beberapa kamera, wireframe, face orientation, diff dua gambar).
+- Python lewat `exec` berjalan di bawah kebijakan `guarded` secara default; `--exec off` mematikannya.
+- Klaim kecepatan (startup 19 ms vs 1,0 s; scene read 0,25 ms vs 53 ms; 100 objek 440 ms vs 5,5 s) diukur penulisnya sendiri terhadap mcp-for-blender 2.4.1 di Blender 5.3 Windows 11. Judul repo menulis "20x" di halaman About dan "30x" di README. Reproduksi lewat `docs/bench.mjs` di repo.
+
+Pasang (dari README repo):
+
+```sh
+npm install -g @el4cteo/rust-blender-mcp   # atau: cargo install rust-blender-mcp
+rust-blender-mcp install                   # pasang ekstensi ke Blender
+claude mcp add --scope user blender -- rust-blender-mcp
+rust-blender-mcp doctor                   # cek seluruh rantai
+```
+
+- Untuk client lain: `{"mcpServers": {"blender": {"command": "rust-blender-mcp"}}}`.
+- Jangan daftarkan dua server dengan nama `blender` di client yang sama. Pilih salah satu, `blender-mcp` (ahujasid) atau versi Rust ini.
+- Pilih versi Rust bila butuh tool call yang lebih cepat atau render multi-kamera. `blender-mcp` tetap pilihan yang lebih mapan: bintangnya lebih banyak dan sudah lebih lama dipakai. Repo Rust ini masih muda.
+
+SOP tambahan untuk versi Rust:
+- Pin versi npm/crates (jangan `@latest` untuk proyek sungguhan).
+- Mulai dengan `--read-only` atau `--exec off` sampai tool-nya dipahami.
+- Mode remote TCP (`BMCP_TCP_LISTEN`) hanya di loopback dan lewat SSH tunnel. Token-nya tidak terenkripsi.
+- Token dan key jangan ditulis di chat atau di file skill.
+
 ## Lisensi & batas komersial
 
 - **MIT** (file `LICENSE` di repo, © 2025 Siddharth Ahuja; badge + halaman repo GitHub, 28 Nov 2026) — bebas komersial. Repo ini **bukan** buatan Blender Foundation (proyek komunitas, pihak ketiga).

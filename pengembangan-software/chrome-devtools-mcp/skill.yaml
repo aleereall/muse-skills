@@ -1,0 +1,5 @@
+name: "chrome-devtools-mcp"
+title: "Chrome DevTools for Agents"
+description: "Let the agent open Chrome itself and read its console, network requests and performance traces through the chrome-devtools-mcp server, or through the Chrome DevTools Protocol."
+category: "Software development"
+include_in_prompt: false

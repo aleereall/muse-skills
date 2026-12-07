@@ -137,7 +137,7 @@ transport (A / B / C) → Publish to Roblox → asset ID
 Config.Animations di project → QA di game (gate 7)
 ```
 
-## Konvensi project ini (TemanTown)
+## Konvensi project ini (roblox3d)
 
 Kalau kamu mengerjakan animasi untuk **project ini**, ikuti yang sudah ada, jangan
 bikin konvensi baru:

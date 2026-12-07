@@ -1,0 +1,5 @@
+name: auto-editor
+title: auto-editor — Potong Bagian Hening Otomatis (Panduan Saja)
+description: Potong otomatis bagian hening atau diam dari video dan audio (CLI), dengan ekspor ke Premiere, Resolve, Final Cut, Kdenlive. Belum dites di VM ini.
+category: video-animasi
+include_in_prompt: false

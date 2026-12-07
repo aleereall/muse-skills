@@ -1,11 +1,12 @@
 # Pengembangan Software
 
-Skill di kategori ini: **48**.
+Skill di kategori ini: **49**.
 
 | Skill | Deskripsi |
 |---|---|
 | [aider](aider/) | - Pakai skill ini saat user minta bantuan coding lewat CLI: edit file bareng AI, commit ke git, atau refactor kode dari terminal. |
 | [browser-use](browser-use/) | - Use this skill when the user asks an agent to do a multi-step task in a real browser, such as booking, shopping, filling a form, or scr... |
+| [chrome-devtools-mcp](chrome-devtools-mcp/) | Let the agent open Chrome itself and read its console, network requests and performance traces, via MCP or the Chrome DevTools Protocol. |
 | [claude-code](claude-code/) | Delegate coding tasks to Claude Code (Anthropic's autonomous coding agent CLI) via the Hermes terminal. Claude Code v2.x can read files, ... |
 | [codebase-inspection](codebase-inspection/) | Analyze repositories for lines of code, language breakdown, file counts, and code-vs-comment ratios using pygount. |
 | [codex](codex/) | Delegate coding tasks to Codex via the Hermes terminal. Codex is OpenAI's autonomous coding agent CLI. |
