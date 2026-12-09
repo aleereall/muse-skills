@@ -74,15 +74,25 @@ jobs:
         env:
           TARGET: ${{ github.event.inputs.target || 'video-animasi/premium-video-animasi/_sumber-drive' }}
         run: |
-          set -uo pipefail
-          echo "===== sizes ====="
-          du -ah "$TARGET" 2>/dev/null | sort -k2 | head -200
-          echo "===== file tree ====="
-          ( cd "$TARGET" && find . -type f -printf '%s\t%p\n' 2>/dev/null | sort -k2 | head -2000 )
-          echo "===== big files over 1MB ====="
-          ( cd "$TARGET" && find . -type f -size +1M -printf '%s\t%p\n' 2>/dev/null | sort -rn | head -50 )
+          set -u
+          python3 - "$TARGET" <<'PY' || true
+          import os, sys
+          root = sys.argv[1]
+          total = 0
+          for dirpath, dirnames, filenames in os.walk(root):
+              dirnames.sort()
+              for fn in sorted(filenames):
+                  p = os.path.join(dirpath, fn)
+                  size = os.path.getsize(p)
+                  total += size
+                  depth = p.count(os.sep)
+                  if depth <= 6:
+                      print(f"{size}\t{p}")
+          print("TOTAL_BYTES", total)
+          PY
 
       - name: Upload extracted files
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: drive-extract
