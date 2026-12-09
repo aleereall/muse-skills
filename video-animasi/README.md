@@ -60,6 +60,7 @@ Skill di kategori ini: **97**.
 | [pillow](pillow/) | > Status: TERVERIFIKASI jalan di VM ini (27 Nov 2026). Pillow 11.3.0 |
 | [pixelfx](pixelfx/) | > Bisa jalan di VM ini untuk render sprite sheet (Node + canvas CPU, tanpa GPU). Preview interaktif butuh browser; render sheet-nya deter... |
 | [pixijs](pixijs/) | PixiJS adalah creation engine / renderer 2D untuk web: menggambar sprite, bentuk, dan teks ke canvas lewat GPU (WebGL, opsional WebGPU) d... |
+| [premium-video-animasi](premium-video-animasi/) | Kumpulan skill video animasi dari folder Drive pribadi. Saat ini berisi cartoon-audio-short; arsip lain masih menunggu diekstrak. |
 | [pretext](pretext/) | @chenglou/pretext is a 15KB zero-dependency TypeScript library by Cheng Lou (React core, ReasonML, Midjourney) for DOM-free multiline tex... |
 | [psk-psa](psk-psa/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
 | [pyscenedetect](pyscenedetect/) | > PANDUAN SAJA — belum dites di VM ini. Cari setiap cut dan fade dalam video, lalu potong per adegan. |
