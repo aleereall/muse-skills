@@ -1,4 +1,5 @@
 # Sumber: folder Google Drive "skills" (publik). Format: file-id nama-berkas-lengkap-dengan-ekstensi
+# Jalankan ulang 2026-12-09: ekstraksi semua arsip, unggah artifact drive-extract.
 1p3m6MoVCK55eqrJYVQgvi3eqsbywOFpu cartoon-short-kit.zip
 10rHlTLAFdzJJ3SMJPaOlFLbVZ6Y9lBi8 KELAS_SEKOLAH_NGONTEN-20261209T102147Z-1-001.zip
 1FDzXiOr6nXR2yfeMi65jk-jY7sWvFNoc kinetic-mograph-skill.zip
