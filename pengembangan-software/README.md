@@ -1,6 +1,6 @@
 # Pengembangan Software
 
-Skill di kategori ini: **50**.
+Skill di kategori ini: **51**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -32,6 +32,7 @@ Skill di kategori ini: **50**.
 | [lightpanda](lightpanda/) | Browser headless ringan yang ditulis dengan Zig untuk agen dan otomatisasi web: fetch HTML/Markdown, server CDP dan MCP. Belum dites di VM ini. |
 | [lightrag](lightrag/) | - Pakai skill ini saat user minta tanya-jawab di atas banyak dokumen: LightRAG membaca dokumen, membangun knowledge graph, lalu menjawab ... |
 | [llama-cpp](llama-cpp/) | Use this skill for local GGUF inference, quant selection, or Hugging Face repo discovery for llama.cpp. |
+| [muse-active-learning](muse-active-learning/) | Atur alur Muse saat tugas macet: cek memori, cari sumber resmi atau GitHub bila perlu, minta persetujuan sebelum memakai cara baru. Markdown saja (MIT). |
 | [node-inspect-debugger](node-inspect-debugger/) | When console.log isn't enough, drive Node's built-in V8 inspector programmatically from the terminal. You get real breakpoints, step in/o... |
 | [node-red](node-red/) | Node-RED adalah alat workflow/automation visual berbasis Node.js: lo sambungin node-node (input, proses, output) di editor berbasis brows... |
 | [opencode](opencode/) | Use OpenCode as an autonomous coding worker orchestrated by Hermes terminal/process tools. OpenCode is a provider-agnostic, open-source A... |
