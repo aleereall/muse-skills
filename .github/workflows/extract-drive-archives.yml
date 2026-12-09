@@ -30,7 +30,7 @@ jobs:
             case "$line" in \#*) continue ;; esac
             id="${line%% *}"
             name="${line#* }"
-            out="$TARGET/$name"
+            out="$TARGET/${name%.*}"
             case "$name" in
               *.zip|*.skill) ;;
               *) continue ;;
