@@ -6,6 +6,10 @@ on:
         description: Folder to extract into
         required: false
         default: video-animasi/premium-video-animasi/_sumber-drive
+  push:
+    branches: [main]
+    paths:
+      - 'video-animasi/premium-video-animasi/_sumber-drive/download-urls.txt'
 permissions:
   contents: read
 jobs:
