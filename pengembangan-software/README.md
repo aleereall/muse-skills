@@ -1,6 +1,6 @@
 # Pengembangan Software
 
-Skill di kategori ini: **49**.
+Skill di kategori ini: **50**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -29,6 +29,7 @@ Skill di kategori ini: **49**.
 | [hermes-telegram-gateway](hermes-telegram-gateway/) | Complements the bundled hermes-agent skill (which only covers the gateway command |
 | [huggingface-hub](huggingface-hub/) | The hf command is the modern command-line interface for interacting with the Hugging Face Hub, providing tools to manage repositories, mo... |
 | [inspecting-hermes-desktop-dom](inspecting-hermes-desktop-dom/) | When you are developing apps/desktop and the user is running that same app |
+| [lightpanda](lightpanda/) | Browser headless ringan yang ditulis dengan Zig untuk agen dan otomatisasi web: fetch HTML/Markdown, server CDP dan MCP. Belum dites di VM ini. |
 | [lightrag](lightrag/) | - Pakai skill ini saat user minta tanya-jawab di atas banyak dokumen: LightRAG membaca dokumen, membangun knowledge graph, lalu menjawab ... |
 | [llama-cpp](llama-cpp/) | Use this skill for local GGUF inference, quant selection, or Hugging Face repo discovery for llama.cpp. |
 | [node-inspect-debugger](node-inspect-debugger/) | When console.log isn't enough, drive Node's built-in V8 inspector programmatically from the terminal. You get real breakpoints, step in/o... |
