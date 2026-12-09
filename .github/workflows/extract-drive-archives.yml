@@ -1,0 +1,83 @@
+name: extract-drive-archives
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Folder to extract into
+        required: false
+        default: video-animasi/premium-video-animasi/_sumber-drive
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract
+        env:
+          TARGET: ${{ github.event.inputs.target || 'video-animasi/premium-video-animasi/_sumber-drive' }}
+        run: |
+          set -uo pipefail
+          mkdir -p "$TARGET"
+          while read -r id name; do
+            [ -z "${id:-}" ] && continue
+            out="$TARGET/$name"
+            case "$name" in
+              *.zip|*.skill) ;;
+              *) continue ;;
+            esac
+            ext=".zip"
+            case "$name" in *.skill) ext=".skill" ;; esac
+            f="/tmp/$(echo "$name" | tr '/ ()' '____')$ext"
+            base=$(basename "$f" "$ext")
+            echo "::group::download $name"
+            curl -sL --retry 3 -o "$f" "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t" || true
+            size=$(stat -c%s "$f" 2>/dev/null || echo 0)
+            echo "downloaded $size bytes"
+            if [ "$size" -lt 10000 ]; then
+              echo "::warning::download too small for $name ($size bytes)"
+            elif [ "$size" -gt 100000000 ]; then
+              echo "::warning::$name is $size bytes, skipping extraction"
+              continue
+            else
+              mkdir -p "$out"
+              python3 - "$f" "$out" <<'PY'
+          import sys, zipfile, tarfile, os
+          src, out = sys.argv[1], sys.argv[2]
+          try:
+              if zipfile.is_zipfile(src):
+                  with zipfile.ZipFile(src) as z:
+                      z.extractall(out)
+                  print("zip ok:", len(os.listdir(out)), "top entries")
+              else:
+                  with tarfile.open(src) as t:
+                      t.extractall(out, filter='data')
+                  print("tar ok:", len(os.listdir(out)), "top entries")
+          except Exception as e:
+              print("EXTRACT FAILED:", e)
+          PY
+            fi
+            rm -f "$f"
+            echo "::endgroup::"
+          done < "$TARGET/download-urls.txt"
+
+      - name: List results
+        env:
+          TARGET: ${{ github.event.inputs.target || 'video-animasi/premium-video-animasi/_sumber-drive' }}
+        run: |
+          set -uo pipefail
+          echo "===== sizes ====="
+          du -ah "$TARGET" 2>/dev/null | sort -k2 | head -200
+          echo "===== file tree ====="
+          ( cd "$TARGET" && find . -type f -printf '%s\t%p\n' 2>/dev/null | sort -k2 | head -2000 )
+          echo "===== big files over 1MB ====="
+          ( cd "$TARGET" && find . -type f -size +1M -printf '%s\t%p\n' 2>/dev/null | sort -rn | head -50 )
+
+      - name: Upload extracted files
+        uses: actions/upload-artifact@v4
+        with:
+          name: drive-extract
+          path: video-animasi/premium-video-animasi/_sumber-drive/**
+          retention-days: 90
+          if-no-files-found: warn
