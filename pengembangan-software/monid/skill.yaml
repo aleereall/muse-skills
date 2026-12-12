@@ -1,0 +1,5 @@
+name: "monid"
+title: "Monid — Marketplace Tool Agen"
+description: "Satu API key + satu saldo untuk 4.400+ endpoint data/AI berbayar (scraping, search, enrichment, sosmed, on-chain, generate media), bayar per panggilan via CLI monid discover/inspect/run."
+category: "pengembangan-software"
+include_in_prompt: false

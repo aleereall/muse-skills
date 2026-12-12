@@ -1,5 +1,0 @@
-name: muse-grok-x-search
-title: X Search via Grok Build (Baca Saja)
-description: Mencari reaksi, balasan, dan kutipan di X lewat CLI Grok Build dan tool x_search. Hanya baca; butuh akun Grok Build. Jangan pakai Grok Build 2.x.
-category: bisnis-pemasaran
-include_in_prompt: false

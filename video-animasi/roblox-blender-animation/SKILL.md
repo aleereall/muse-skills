@@ -80,6 +80,36 @@ Jangan pakai C untuk R15 standar hanya karena "kelihatan lebih resmi" — hasiln
 9. **Uji di ukuran kecil.** Kalau pose tidak kebaca saat viewport dikecilkan jadi
    ~200px, pemain juga tidak akan kebaca dari jarak 10 stud.
 
+## Character locking / face memo
+
+Adaptasi dari workflow AI-video artikel @kodama_aiojisan "Muse 動画制作の教科書"
+(4 Des 2026, via quote-post @niramayo2096). Aslinya buat menjaga wajah karakter
+tetap sama antar cut di video AI; di sini diadaptasi ke pipeline Blender →
+Studio. **Ini adaptasi — belum terbukti di render Blender user**, jadi
+perlakukan angkanya sebagai spesifikasi yang harus lolos frame-confirmation,
+bukan fakta.
+
+- **Face memo = satu spesifikasi wajah yang dikunci per karakter.** Simpan di
+  satu file per tokoh (mis. `characters/pak-ali.md` di folder proyek): ukuran
+  kotak mata/mulut/alis + nilai rotasi sumbu Y per ekspresi (aturan AGENTS.md:
+  rotasi wajah sumbu Y `rot=(0,angle,0)`, BUKAN sumbu Z; smile MouthL
+  `(0,+25,0)`, MouthR `(0,-25,0)`; mata happy EyeA `(0,-35,0)`, EyeB
+  `(0,+35,0)`). Tiap animasi/episode memakai angka yang sama — jangan
+  kira-kira ulang.
+- **Character sheet = 4 render still dari Blender** (depan / samping / jalan /
+  close-up wajah) sebagai acuan visual per karakter, sekali per tokoh.
+- **Tes pendek dulu: 6 detik, 1 gerakan** (mis. angguk pelan 1x). Konfirmasi
+  wajah + proporsi sebelum bangun animasi/episode penuh.
+- **1 perbaikan per iterasi.** Kalau ada yang salah, ubah 1 hal saja, cek
+  ulang. Jangan ubah wajah + rig + timing sekaligus — tidak ketahuan mana
+  yang memperbaikinya.
+- **Catatan cakupan:** untuk animasi in-game, wajah hampir tidak terlihat
+  dari jarak main — locking di sini lebih penting untuk konsistensi model
+  (proporsi, outfit, aksesori) antar animasi; untuk video/series, wajahnya
+  sendiri yang dikunci. Jebakan dari uji penulis artikel: aksesori
+  (kacamata) yang melorot di tengah adegan — parent aksesori ke bone kepala
+  dan cek di tiap shot, bukan cuma di awal.
+
 ## Struktur paket
 
 ```
@@ -137,7 +167,7 @@ transport (A / B / C) → Publish to Roblox → asset ID
 Config.Animations di project → QA di game (gate 7)
 ```
 
-## Konvensi project ini (roblox3d)
+## Konvensi project ini (TemanTown)
 
 Kalau kamu mengerjakan animasi untuk **project ini**, ikuti yang sudah ada, jangan
 bikin konvensi baru:

@@ -1,5 +1,0 @@
-name: "lightpanda"
-title: "Lightpanda — Browser Headless Ringan untuk Agen (Panduan Saja)"
-description: "Browser headless yang ditulis dengan Zig (bukan Chromium) untuk agen dan otomatisasi web: fetch HTML/Markdown, server CDP dan MCP. Binary Linux/macOS; belum dites di VM ini."
-category: "Software development"
-include_in_prompt: false

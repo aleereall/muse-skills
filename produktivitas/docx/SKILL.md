@@ -40,7 +40,6 @@ Write the script and `require('docx')`. The model knows the API; these are the f
 - **`ImageRun` requires `type:`** (`"png"`, `"jpg"`, …).
 - **`PageBreak` must be inside a `Paragraph`.**
 - **Never use `\n`** — use separate `Paragraph` elements.
-- **Headings:** style every level you use (`title`, `heading1`, `heading2`…) in `styles.default`, each with its own font, `before` and `after` spacing, and `keepNext`. The built-in heading styles set none of these.
 - **TOC:** headings must use built-in `HeadingLevel.*`; custom heading styles need `outlineLevel` set or they won't appear.
 - **Don't use a table as a horizontal rule** — use a paragraph bottom border instead.
 - **Dot-leader / right-aligned-on-same-line:** use `PositionalTab` (`alignment: PositionalTabAlignment.RIGHT`, `leader: PositionalTabLeader.DOT`) inside a `TextRun`, not literal `.` or space padding.
@@ -50,7 +49,6 @@ Write the script and `require('docx')`. The model knows the API; these are the f
 After writing a `.docx`, render it and look at it:
 
 ```bash
-zip -d output.docx '*/' >/dev/null || true   # drop folder entries; Word can refuse files that have them
 python scripts/office/soffice.py --headless --convert-to pdf output.docx
 pdftoppm -jpeg -r 100 output.pdf page
 ls page-*.jpg   # then inspect each with vision_analyze

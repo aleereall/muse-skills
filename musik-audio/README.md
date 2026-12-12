@@ -1,11 +1,10 @@
 # Musik & Audio
 
-Skill di kategori ini: **8**.
+Skill di kategori ini: **7**.
 
 | Skill | Deskripsi |
 |---|---|
 | [ace-step](ace-step/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh CUDA GPU. |
-| [deepfilternet](deepfilternet/) | > PANDUAN SAJA — belum dites di VM ini. Bersihkan rekaman suara dari derau ruangan. |
 | [demucs](demucs/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh mesin kuat (torch). |
 | [kokoro](kokoro/) | > Status: bisa jalan di CPU — runtime tidak dites di VM ini (terlalu |
 | [songsee](songsee/) | Generate spectrograms and multi-panel audio feature visualizations from audio files. |

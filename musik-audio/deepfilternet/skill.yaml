@@ -1,5 +1,0 @@
-name: deepfilternet
-title: DeepFilterNet — Pengurang Derau Suara (Panduan Saja)
-description: Bersihkan rekaman suara dari derau ruangan dengan model DeepFilterNet (biner deep-filter atau paket Python). Audio WAV 48 kHz; belum dites di VM ini.
-category: musik-audio
-include_in_prompt: false

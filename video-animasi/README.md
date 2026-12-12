@@ -1,6 +1,6 @@
 # Video & Animasi
 
-Skill di kategori ini: **97**.
+Skill di kategori ini: **94**.
 
 | Skill | Deskripsi |
 |---|---|
@@ -10,7 +10,6 @@ Skill di kategori ini: **97**.
 | [anime-js](anime-js/) | Anime.js adalah library animasi JavaScript yang ringan untuk menganimasikan CSS, SVG, atribut DOM, dan objek JavaScript biasa lewat satu ... |
 | [ascii-video](ascii-video/) | Use when users request: ASCII video, text art video, terminal-style video, character art animation, retro text visualization, audio visua... |
 | [babylon-js](babylon-js/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh browser dengan WebGL/WebGPU (laptop) dan/atau headless Chrome untuk render frame. Jangan co... |
-| [auto-editor](auto-editor/) | > PANDUAN SAJA — belum dites di VM ini. Potong bagian hening otomatis dari video dan audio, dengan ekspor ke editor lain. |
 | [blender](blender/) | > PANDUAN SAJA — tidak jalan di VM ini. Blender tidak terinstall di VM ini (which blender kosong), VM tanpa GPU, RAM tersedia ~600 MB. Re... |
 | [blender-mcp](blender-mcp/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh Blender 3.0+ di laptop + Python 3.10+. |
 | [blender-mcp-assembly-skill](blender-mcp-assembly-skill/) | > PANDUAN SAJA — tidak jalan di VM ini. Ini lapisan aturan kerja di atas blender-mcp (server MCP yang sudah ada), bukan server/aplikasi s... |
@@ -20,7 +19,6 @@ Skill di kategori ini: **97**.
 | [cinetic](cinetic/) | Agent skill yang membuat coding agent menyutradarai film pendek (bukan sekadar menyusun komponen animasi). Dibangun untuk dua film yang p... |
 | [color-grade-ai](color-grade-ai/) | > Bisa jalan di VM ini (Python + Ruby + ffmpeg, tanpa GPU, tanpa API key). Repo kecil (46 stars) dan sepi sejak Agustus 2026 — pakai meto... |
 | [comfyui](comfyui/) | Generate images, video, audio, and 3D content through ComfyUI using the |
-| [concat](concat/) | Editor video gratis yang berjalan lokal dengan server MCP bawaan: agen bisa memotong, memberi caption, mengatur keyframe, dan mengekspor. Beta; pasang di laptop. |
 | [d3](d3/) | D3.js (Data-Driven Documents) adalah library JavaScript untuk membuat visualisasi data kustom di browser — mengikat data ke elemen DOM/SV... |
 | [davinci-mcp](davinci-mcp/) | > PANDUAN SAJA — butuh DaVinci Resolve (Free) terinstall di laptop user + Python 3.10+ + ffmpeg. Repo ini kecil (38 stars): belum teruji ... |
 | [effectcraft](effectcraft/) | > PANDUAN SAJA — tidak jalan di VM ini. Aplikasi desktop; render berat jalan di laptop user (Windows x64). Jangan coba install atau rende... |
@@ -60,10 +58,8 @@ Skill di kategori ini: **97**.
 | [pillow](pillow/) | > Status: TERVERIFIKASI jalan di VM ini (27 Nov 2026). Pillow 11.3.0 |
 | [pixelfx](pixelfx/) | > Bisa jalan di VM ini untuk render sprite sheet (Node + canvas CPU, tanpa GPU). Preview interaktif butuh browser; render sheet-nya deter... |
 | [pixijs](pixijs/) | PixiJS adalah creation engine / renderer 2D untuk web: menggambar sprite, bentuk, dan teks ke canvas lewat GPU (WebGL, opsional WebGPU) d... |
-| [premium-video-animasi](premium-video-animasi/) | Kumpulan skill video animasi dari folder Drive pribadi. Saat ini berisi cartoon-audio-short; arsip lain masih menunggu diekstrak. |
 | [pretext](pretext/) | @chenglou/pretext is a 15KB zero-dependency TypeScript library by Cheng Lou (React core, ReasonML, Midjourney) for DOM-free multiline tex... |
 | [psk-psa](psk-psa/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
-| [pyscenedetect](pyscenedetect/) | > PANDUAN SAJA — belum dites di VM ini. Cari setiap cut dan fade dalam video, lalu potong per adegan. |
 | [raea](raea/) | > EKSPERIMENTAL — PANDUAN SAJA. Butuh GPU (DirectX 12/Vulkan) + app/CLI-nya, jadi HANYA jalan di laptop user, TIDAK jalan di VM ini (tanp... |
 | [rea-video](rea-video/) | > Jalan di VM ini untuk analisis offline (ffmpeg + Python, tanpa model vision). Butuh kunci API model vision (Gemini/Doubao) hanya kalau ... |
 | [react-postprocessing](react-postprocessing/) | Wrapper React untuk library postprocessing (pmndrs), khusus @react-three/fiber. Menambah efek layar (screen-space) setelah tiap frame 3D ... |
@@ -75,7 +71,7 @@ Skill di kategori ini: **97**.
 | [remotion-skills](remotion-skills/) | > Status: skill Markdown siap dipakai; render Remotion butuh Node.js + |
 | [rife](rife/) | > PANDUAN SAJA — tidak jalan di VM ini. RIFE butuh GPU + PyTorch/CUDA (README: 30+ FPS untuk interpolasi 2X 720p di GPU 2080Ti). VM ini t... |
 | [roblox-animation](roblox-animation/) | > Dua dunia, jangan dicampur. Dunia 1 (jalur utama user): video Shorts bergaya |
-| [roblox-blender-animation](roblox-blender-animation/) | name: roblox-blender-animation |
+| [roblox-blender-animation](roblox-blender-animation/) | Skill ini dipakai untuk mengerjakan satu rangkaian penuh: dari ide cerita sampai |
 | [spring-bones](spring-bones/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |
 | [stickman-video-director](stickman-video-director/) | > PANDUAN SAJA — tidak jalan di VM ini, butuh budget Google Flow/API + langganan agent. |
 | [sverchok](sverchok/) | > PANDUAN SAJA — tidak jalan di VM ini. Butuh Blender di laptop/PC user (Blender tidak terinstall di VM ini, tanpa GPU, RAM ~600 MB). Add... |

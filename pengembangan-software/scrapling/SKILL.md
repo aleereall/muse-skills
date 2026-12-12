@@ -1,56 +1,43 @@
-# PANDUAN SAJA — tidak jalan di VM ini, butuh Python 3.10+ dan `scrapling install` (browser) di laptop
+# PANDUAN SAJA — tidak jalan di VM ini, butuh Python + dependensi browser (cek kebutuhan runtime di repo)
 
 # Scrapling
 
 ## Apa itu
-Scrapling adalah framework Python untuk scraping: request HTTP dengan impersonasi browser, browser stealth untuk halaman JavaScript, parser CSS/XPath, dan spider untuk crawling. Halaman bisa diubah menjadi Markdown bersih yang siap dibaca LLM.
+Scrapling adalah library Python untuk scraping website — termasuk halaman dinamis (JavaScript) — dengan output yang bersih dan siap dibaca LLM, biasanya dalam bentuk Markdown. Dipakai untuk mengambil isi artikel / dokumentasi dari halaman web untuk riset.
 
 ## Repo resmi
-- https://github.com/D4Vinci/Scrapling (BSD-3-Clause, menurut README repo)
-- Dokumentasi: https://scrapling.readthedocs.io
+- https://github.com/D4Vinci/Scrapling
 
 ## Jalur
-Library Python (pip) dan CLI `scrapling`. Ada juga server MCP dan Agent Skill untuk agen (`pip install "scrapling[ai]"`).
+Library Python (pip).
 
 > **Pilih satu scraper: Scrapling ATAU Crawl4AI.** Jangan pasang keduanya — fungsinya tumpang tindih. Pilih Scrapling kalau mau library Python yang ringan dan langsung dipakai dari script; pilih Crawl4AI kalau mau fitur crawling besar-besaran + server Docker.
 
 ## Cara install & pakai
 
 ```bash
-pip install "scrapling[fetchers]"
-scrapling install    # unduh browser; hanya perlu untuk StealthyFetcher
+pip install scrapling
 ```
-
-`pip install scrapling` saja hanya memasang parser. Import dari `scrapling.fetchers` akan gagal tanpa `[fetchers]`.
 
 ```python
 from scrapling.fetchers import Fetcher
 
 page = Fetcher.get("https://example.com/artikel")
-print(page.css("h1::text").get())
-print(page.css("p::text").getall())
-print(page.xpath("//p/text()").getall())
-print(page.markdown())   # isi halaman sebagai Markdown bersih
-```
-
-Untuk halaman dinamis (JavaScript), pakai `StealthyFetcher.fetch(url)` dari `scrapling.fetchers`.
-
-CLI (perlu `pip install "scrapling[shell]"`):
-
-```bash
-scrapling extract get "https://example.com/artikel" artikel.md
+# Ambil teks bersih / Markdown
+print(page.markdown)          # bila tersedia
+print(page.css("h1::text"))   # selektor CSS
+print(page.xpath("//p/text()"))
 ```
 
 Cek README repo untuk API terbaru — nama fungsi bisa berubah antar versi.
 
 ## Butuh apa
-- Python 3.10+.
-- `Fetcher` (HTTP) tidak butuh browser. `StealthyFetcher` butuh `scrapling install`.
-- Tanpa GPU; CPU/RAM ringan untuk satu halaman. Browser butuh RAM lebih besar.
+- Python 3.9+ dan `pip install scrapling`; dependensi browser/headless mungkin diperlukan untuk halaman dinamis — cek `requirements` di repo sebelum install.
+- Tanpa GPU; CPU/RAM ringan untuk scraping halaman satuan.
 - API key: tidak.
 
 ## Lisensi & batas komersial
-- BSD-3-Clause menurut README repo. Baca file LICENSE di repo sebelum mengklaim lisensi.
+- Lisensi: cek file LICENSE di repo sebelum klaim (tulis di sini setelah dicek: buka https://github.com/D4Vinci/Scrapling/blob/main/LICENSE). Jangan klaim lisensi komersial tanpa membaca file itu.
 
 ## Larangan
 - **Jangan pakai untuk bypass Cloudflare / CAPTCHA / login.** Kalau situs menampilkan CAPTCHA atau memblokir, berhenti — itu sinyal situs tidak mengizinkan scraping.

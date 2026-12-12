@@ -269,6 +269,38 @@ follow-through. Kunci ekspresi + gerakan kepala + SFX dalam satu beat
 yang sama — wajah saja tidak cukup; kepala menunduk + bahu turun menjual
 "sedih" lebih dari sekadar mulut turun.
 
+**Character locking / face memo — kunci wajah antar episode (adaptasi).**
+
+Diambil dari workflow AI-video artikel @kodama_aiojisan "Muse 動画制作の教科書"
+(4 Des 2026, via quote-post @niramayo2096) — aslinya buat video AI, diadaptasi
+ke Blender manual di sini. **Ini adaptasi, bukan teknik yang sudah terbukti di
+render Blender user** — yang terbukti baru aturannya di bawah; tampilannya
+masih harus dilihat di frame render user.
+
+- **Face memo = spesifikasi wajah yang dikunci per karakter.** Satu file per
+  tokoh (mis. `characters/pak-ali.md` di folder proyek) berisi angka yang
+  sama dipakai tiap episode: ukuran kotak mata/mulut/alis + nilai rotasi
+  sumbu Y per ekspresi (aturan AGENTS.md: rotasi wajah sumbu Y,
+  `rot=(0,angle,0)` — BUKAN sumbu Z; smile MouthL `(0,+25,0)`, MouthR
+  `(0,-25,0)`; mata happy EyeA `(0,-35,0)`, EyeB `(0,+35,0)`). Jangan
+  kira-kira ulang tiap episode — kalau angkanya beda, mukanya beda.
+- **Character sheet = 4 render still dari Blender** (depan / samping /
+  jalan / close-up wajah) sebagai acuan visual per karakter. Contoh utama:
+  Pak Ali (jas hitam + dasi merah + peci hitam) dan protagonis party
+  (avatar user). Render sheet ini sekali per karakter, dipakai ulang tiap
+  episode.
+- **Tes 6 detik, 1 gerakan, sebelum episode penuh.** Render 1 shot tes
+  pendek (satu aksi, mis. angguk pelan 1x), konfirmasi wajah + proporsi
+  dulu. Kalau wajah sudah lolos di tes, baru bangun episode penuh.
+- **1 perbaikan per iterasi.** Kalau frame salah, ubah 1 hal saja, render
+  ulang, cek ulang — selaras dengan aturan frame-confirmation (kirim frame,
+  tunggu konfirmasi semua, baru animasi).
+- **Jebakan dari uji penulis artikel:** karakter neneknya lolos uji wajah
+  setelah 2 tes 6 detik, tapi kacamatanya melorot di tengah adegan. Analog
+  di Blender: aksesori (peci, kacamata, dasi) yang bergeser antar shot —
+  parent aksesori ke bone kepala dan cek posisinya di tiap frame
+  konfirmasi, jangan cuma di frame pertama.
+
 ## 5. Asset — dari mana ambil, apa lisensinya
 
 Detail lengkap + tabel: `assets.md`. Ringkasan yang harus diingat:
